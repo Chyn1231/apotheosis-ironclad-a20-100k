@@ -1,6 +1,6 @@
 # Apotheosis · 100,000 Ironclad A20 runs
 
-[Simplified Chinese README](README.zh-CN.md)
+[简体中文](README.zh-CN.md)
 
 Raw Slay the Spire simulation data for 100,000 distinct random seeds. The official Apotheosis v1.2.0 `pi3c10` policy played Ironclad on Ascension 20 with greedy actions and no search. **93,668 runs had a verified Heart kill (93.668%).** Credit to Kevin Li and the Apotheosis project. [Upstream release](https://github.com/StS-Apotheosis/Apotheosis/releases/tag/v1.2.0)
 
