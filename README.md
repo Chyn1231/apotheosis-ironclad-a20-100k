@@ -47,6 +47,8 @@ Expected result: `100000 | 100000 | 93668 | 93.668`.
 
 ## Inspect one run step by step
 
+The 100,000 action sequences contain 112,026,542 steps. The 23,261,988 out-of-combat decision rows and 88,764,554 combat-step rows were checked against every action byte. Every seed has one matching record per step, starting at zero.
+
 `seed` joins observations to the run. Keep it as a 64-bit integer or a decimal string when passing it through tools that store numbers as floating point. `step` is zero-based. The byte at index `step` in `runs.actions` is the executed action code. Join out-of-combat decisions to alternatives on **both** `seed` and `step`. For encounter-level enemy and potion data use `seed` and `combat_index`.
 
 The following Python example needs DuckDB (`python -m pip install duckdb`) and the `runs`, `decisions` and `combat_steps` archives. It prints the first 30 actions for one seed. Remove `LIMIT 30` to inspect the full trajectory. Combat rows contain selected state fields and the count of legal actions. The full list of legal action codes is recorded on out-of-combat decision rows. [vocab.json](vocab.json) maps a positive observation entity ID to the entry at index `id - 1` in its vocabulary.
