@@ -1,0 +1,924 @@
+{
+  "runs": 100000,
+  "distinct_seeds": 100000,
+  "verified_hearts": 93668,
+  "source_batches": 999,
+  "tables": {
+    "combat_enemies": {
+      "files": 999,
+      "rows": 6107822,
+      "archive_bytes": 79896147,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "combat_index": [
+          "int64"
+        ],
+        "monster_id": [
+          "int64"
+        ],
+        "spawn": [
+          "int64"
+        ],
+        "list_pos_first": [
+          "int64"
+        ],
+        "first_step": [
+          "int64"
+        ],
+        "first_hp": [
+          "int64"
+        ],
+        "first_max_hp": [
+          "int64"
+        ],
+        "minion": [
+          "bool"
+        ],
+        "lowest_observed_hp": [
+          "int64"
+        ],
+        "last_step": [
+          "int64"
+        ],
+        "last_observed_hp": [
+          "int64"
+        ],
+        "last_observed_max_hp": [
+          "int64"
+        ],
+        "last_observed_dying": [
+          "bool"
+        ],
+        "last_observed_escaping": [
+          "bool"
+        ],
+        "turns_taken": [
+          "int64"
+        ]
+      }
+    },
+    "combat_potions": {
+      "files": 999,
+      "rows": 880658,
+      "archive_bytes": 9766995,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "combat_index": [
+          "int64"
+        ],
+        "potion_id": [
+          "int64"
+        ],
+        "potency": [
+          "int64"
+        ],
+        "slot": [
+          "int64"
+        ],
+        "change": [
+          "string"
+        ],
+        "count": [
+          "int64"
+        ]
+      }
+    },
+    "combat_steps": {
+      "files": 999,
+      "rows": 88764554,
+      "archive_bytes": 631180233,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "kind": [
+          "string"
+        ],
+        "hp": [
+          "int64"
+        ],
+        "max_hp": [
+          "int64"
+        ],
+        "gold": [
+          "int64"
+        ],
+        "turn": [
+          "int64"
+        ],
+        "action": [
+          "int64"
+        ],
+        "energy": [
+          "int64"
+        ],
+        "block": [
+          "int64"
+        ],
+        "card_id": [
+          "int64"
+        ],
+        "hand_size": [
+          "int64"
+        ],
+        "legal_count": [
+          "int64"
+        ],
+        "free_kill_flags": [
+          "int64"
+        ],
+        "free_kill_words": [
+          "list<element: int64>"
+        ],
+        "free_kill_exempt": [
+          "list<element: int64>"
+        ],
+        "damage_dealt": [
+          "int64"
+        ],
+        "damage_taken": [
+          "int64"
+        ],
+        "hp_lost": [
+          "int64"
+        ],
+        "healed": [
+          "int64"
+        ],
+        "block_gained": [
+          "int64"
+        ],
+        "potions_used": [
+          "int64"
+        ],
+        "end_turn": [
+          "int64"
+        ]
+      }
+    },
+    "combats": {
+      "files": 999,
+      "rows": 2946792,
+      "archive_bytes": 80179582,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "combat_index": [
+          "int64"
+        ],
+        "room_kind": [
+          "string"
+        ],
+        "act_boss_id": [
+          "int64"
+        ],
+        "hp_enter": [
+          "int64"
+        ],
+        "max_hp_enter": [
+          "int64"
+        ],
+        "gold_enter": [
+          "int64"
+        ],
+        "entry_turn": [
+          "int64"
+        ],
+        "last_observed_turn": [
+          "int64"
+        ],
+        "decisions": [
+          "int64"
+        ],
+        "dmg_dealt": [
+          "int64"
+        ],
+        "dmg_taken": [
+          "int64"
+        ],
+        "hp_lost": [
+          "int64"
+        ],
+        "hp_healed": [
+          "int64"
+        ],
+        "max_hp_delta": [
+          "int64"
+        ],
+        "block_gained": [
+          "int64"
+        ],
+        "kills": [
+          "int64"
+        ],
+        "combat_won": [
+          "int64"
+        ],
+        "elite_won": [
+          "int64"
+        ],
+        "boss_won": [
+          "int64"
+        ],
+        "gold_delta": [
+          "int64"
+        ],
+        "cards_added": [
+          "int64"
+        ],
+        "cards_removed": [
+          "int64"
+        ],
+        "cards_upgraded": [
+          "int64"
+        ],
+        "relics_added": [
+          "int64"
+        ],
+        "potions_used": [
+          "int64"
+        ],
+        "potions_gained": [
+          "int64"
+        ],
+        "turns_ended": [
+          "int64"
+        ],
+        "auto_steps": [
+          "int64"
+        ],
+        "cards_played": [
+          "int64"
+        ],
+        "escaped": [
+          "int64"
+        ],
+        "stalled": [
+          "int64"
+        ],
+        "escrow_lost": [
+          "int64"
+        ],
+        "room_gold_lost": [
+          "int64"
+        ],
+        "room_gold_x100": [
+          "int64"
+        ],
+        "combat_gold_gained": [
+          "int64"
+        ],
+        "exit_step": [
+          "int64"
+        ],
+        "hp_exit": [
+          "int64"
+        ],
+        "max_hp_exit": [
+          "int64"
+        ],
+        "gold_exit": [
+          "int64"
+        ],
+        "outcome": [
+          "string"
+        ],
+        "continued": [
+          "bool"
+        ],
+        "episode_outcome": [
+          "int64"
+        ],
+        "encounter_id": [
+          "int64"
+        ]
+      }
+    },
+    "deaths": {
+      "files": 996,
+      "rows": 6175,
+      "archive_bytes": 3519197,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "kind": [
+          "string"
+        ],
+        "hp": [
+          "int64"
+        ],
+        "max_hp": [
+          "int64"
+        ],
+        "gold": [
+          "int64"
+        ],
+        "encounter": [
+          "int64"
+        ],
+        "hp_final": [
+          "int64"
+        ]
+      }
+    },
+    "decision_options": {
+      "files": 999,
+      "rows": 107577882,
+      "archive_bytes": 797453534,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "candidate_type": [
+          "string"
+        ],
+        "name": [
+          "string"
+        ],
+        "action": [
+          "int64"
+        ],
+        "slot": [
+          "int64"
+        ],
+        "content_id": [
+          "int64"
+        ],
+        "entity_type": [
+          "string"
+        ],
+        "entity_id": [
+          "int64"
+        ],
+        "entity_name": [
+          "string"
+        ],
+        "price": [
+          "int64"
+        ],
+        "upgrades": [
+          "int64"
+        ],
+        "card_loc": [
+          "int64"
+        ],
+        "card_group": [
+          "int64"
+        ],
+        "count": [
+          "int64"
+        ],
+        "is_picked": [
+          "bool"
+        ],
+        "map_row": [
+          "int64"
+        ],
+        "map_x": [
+          "int64"
+        ],
+        "map_y": [
+          "int64"
+        ],
+        "map_symbol": [
+          "string"
+        ],
+        "map_edges": [
+          "int64"
+        ],
+        "map_flags": [
+          "int64"
+        ],
+        "event_label": [
+          "int64"
+        ],
+        "neow_drawback": [
+          "string"
+        ],
+        "target": [
+          "null"
+        ],
+        "params": [
+          "list<element: int64>"
+        ],
+        "legal": [
+          "bool"
+        ],
+        "selected": [
+          "bool"
+        ]
+      }
+    },
+    "decisions": {
+      "files": 999,
+      "rows": 23261988,
+      "archive_bytes": 225313468,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "kind": [
+          "string"
+        ],
+        "hp": [
+          "int64"
+        ],
+        "max_hp": [
+          "int64"
+        ],
+        "gold": [
+          "int64"
+        ],
+        "action": [
+          "int64"
+        ],
+        "choice_type": [
+          "string"
+        ],
+        "choice": [
+          "string"
+        ],
+        "choice_entity_type": [
+          "string"
+        ],
+        "choice_entity_id": [
+          "int64"
+        ],
+        "room": [
+          "string"
+        ],
+        "event_id": [
+          "int64"
+        ],
+        "event": [
+          "string"
+        ],
+        "event_screen": [
+          "int64"
+        ],
+        "purpose": [
+          "string"
+        ],
+        "source_type": [
+          "string"
+        ],
+        "source_id": [
+          "int64"
+        ],
+        "source": [
+          "string"
+        ],
+        "deck_size": [
+          "int64"
+        ],
+        "purge_cost": [
+          "int64"
+        ],
+        "ruby_key": [
+          "bool"
+        ],
+        "emerald_key": [
+          "bool"
+        ],
+        "sapphire_key": [
+          "bool"
+        ],
+        "held_relic_ids": [
+          "list<element: int64>"
+        ],
+        "held_potion_ids": [
+          "list<element: int64>"
+        ],
+        "legal_actions": [
+          "list<element: int64>"
+        ]
+      }
+    },
+    "deck_changes": {
+      "files": 999,
+      "rows": 4347193,
+      "archive_bytes": 31972990,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "change": [
+          "string"
+        ],
+        "count": [
+          "int64"
+        ],
+        "before_card_id": [
+          "int64"
+        ],
+        "before_upgrades": [
+          "int64"
+        ],
+        "before_misc": [
+          "int64"
+        ],
+        "after_card_id": [
+          "int64"
+        ],
+        "after_upgrades": [
+          "int64"
+        ],
+        "after_misc": [
+          "int64"
+        ],
+        "from_step": [
+          "int64"
+        ]
+      }
+    },
+    "deck_snapshots": {
+      "files": 999,
+      "rows": 14524764,
+      "archive_bytes": 26956141,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "phase": [
+          "string"
+        ],
+        "card_id": [
+          "int64"
+        ],
+        "upgrades": [
+          "int64"
+        ],
+        "misc": [
+          "int64"
+        ],
+        "count": [
+          "int64"
+        ],
+        "observed_step": [
+          "int64"
+        ],
+        "observed_floor": [
+          "int64"
+        ]
+      }
+    },
+    "floors": {
+      "files": 999,
+      "rows": 5556706,
+      "archive_bytes": 34847956,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "kind": [
+          "string"
+        ],
+        "hp": [
+          "int64"
+        ],
+        "max_hp": [
+          "int64"
+        ],
+        "gold": [
+          "int64"
+        ],
+        "room": [
+          "string"
+        ],
+        "deck_size": [
+          "int64"
+        ],
+        "energy_master": [
+          "int64"
+        ]
+      }
+    },
+    "inventory_changes": {
+      "files": 999,
+      "rows": 3720754,
+      "archive_bytes": 21884930,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "item_type": [
+          "string"
+        ],
+        "slot": [
+          "int64"
+        ],
+        "before_id": [
+          "int64"
+        ],
+        "after_id": [
+          "int64"
+        ],
+        "count": [
+          "int64"
+        ],
+        "potency": [
+          "int64"
+        ],
+        "initial": [
+          "bool"
+        ]
+      }
+    },
+    "runs": {
+      "files": 999,
+      "rows": 100000,
+      "archive_bytes": 96392570,
+      "schema": {
+        "floor": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "win": [
+          "int64"
+        ],
+        "decisions": [
+          "int64"
+        ],
+        "turns": [
+          "int64"
+        ],
+        "passes": [
+          "int64"
+        ],
+        "deck_size": [
+          "int64"
+        ],
+        "relics": [
+          "int64"
+        ],
+        "auto_steps": [
+          "int64"
+        ],
+        "content_mask_id": [
+          "int64"
+        ],
+        "outcome": [
+          "string"
+        ],
+        "final_gen": [
+          "int64"
+        ],
+        "hp": [
+          "int64"
+        ],
+        "illegal_actions": [
+          "int64"
+        ],
+        "encounter_id": [
+          "int64"
+        ],
+        "start_hp": [
+          "int64"
+        ],
+        "start_max_hp": [
+          "int64"
+        ],
+        "sampler_id": [
+          "int64"
+        ],
+        "max_hp": [
+          "int64"
+        ],
+        "ascension": [
+          "int64"
+        ],
+        "scenario": [
+          "int64"
+        ],
+        "exam_encounter_id": [
+          "int64"
+        ],
+        "exam_hp": [
+          "int64"
+        ],
+        "exam_max_hp": [
+          "int64"
+        ],
+        "start_act": [
+          "int64"
+        ],
+        "start_floor": [
+          "int64"
+        ],
+        "last_encounter_id": [
+          "int64"
+        ],
+        "heart_killed": [
+          "bool"
+        ],
+        "forfeit_keys": [
+          "int64"
+        ],
+        "seed": [
+          "int64"
+        ],
+        "game_seed": [
+          "string"
+        ],
+        "death": [
+          "bool"
+        ],
+        "gold_end": [
+          "int64"
+        ],
+        "keys": [
+          "int64"
+        ],
+        "prismatic_shard": [
+          "bool"
+        ],
+        "act3_monsters": [
+          "list<element: int64>"
+        ],
+        "act4_monsters": [
+          "list<element: int64>"
+        ],
+        "actions": [
+          "binary"
+        ],
+        "ruby_floor": [
+          "int64"
+        ],
+        "emerald_floor": [
+          "int64"
+        ],
+        "sapphire_floor": [
+          "int64"
+        ],
+        "boss1": [
+          "int64"
+        ],
+        "elite1": [
+          "int64"
+        ],
+        "boss2": [
+          "int64"
+        ],
+        "elite2": [
+          "int64"
+        ],
+        "boss3": [
+          "int64"
+        ],
+        "elite3": [
+          "int64"
+        ],
+        "boss4": [
+          "int64"
+        ],
+        "elite4": [
+          "int64"
+        ],
+        "verified_heart": [
+          "bool"
+        ]
+      }
+    },
+    "value_history": {
+      "files": 999,
+      "rows": 21371468,
+      "archive_bytes": 193860211,
+      "schema": {
+        "seed": [
+          "int64"
+        ],
+        "step": [
+          "int64"
+        ],
+        "act": [
+          "int64"
+        ],
+        "floor": [
+          "int64"
+        ],
+        "kind": [
+          "string"
+        ],
+        "hp": [
+          "int64"
+        ],
+        "max_hp": [
+          "int64"
+        ],
+        "gold": [
+          "int64"
+        ],
+        "model": [
+          "string"
+        ],
+        "turn": [
+          "int64"
+        ],
+        "probability": [
+          "double"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,5720 @@
+{
+  "runs": 100000,
+  "units": [
+    "picked",
+    "offered"
+  ],
+  "diagnostics": {
+    "linked": 2263259,
+    "runs_with_reward_rows": 99999,
+    "visible_groups": 2946873,
+    "opened_groups": 2294017,
+    "selected_all_colors": 1951708
+  },
+  "views": {
+    "visible": {
+      "Anger": {
+        "overall": [
+          29725,
+          232469
+        ],
+        "first": [
+          26144,
+          89310
+        ],
+        "second": [
+          2999,
+          66788
+        ],
+        "first_act1": [
+          24678,
+          53187
+        ],
+        "first_act2": [
+          1363,
+          23518
+        ],
+        "first_act3": [
+          100,
+          11698
+        ],
+        "first_act4": [
+          3,
+          907
+        ],
+        "second_first_picked": [
+          727,
+          22334
+        ],
+        "second_first_declined": [
+          2272,
+          44454
+        ]
+      },
+      "Armaments": {
+        "overall": [
+          54530,
+          232250
+        ],
+        "first": [
+          37859,
+          89358
+        ],
+        "second": [
+          10181,
+          66598
+        ],
+        "first_act1": [
+          28308,
+          53106
+        ],
+        "first_act2": [
+          6697,
+          23527
+        ],
+        "first_act3": [
+          2678,
+          11851
+        ],
+        "first_act4": [
+          176,
+          874
+        ],
+        "second_first_picked": [
+          1623,
+          29899
+        ],
+        "second_first_declined": [
+          8558,
+          36699
+        ]
+      },
+      "Barricade": {
+        "overall": [
+          19194,
+          62603
+        ],
+        "first": [
+          15888,
+          48290
+        ],
+        "second": [
+          3006,
+          12212
+        ],
+        "first_act1": [
+          5848,
+          25163
+        ],
+        "first_act2": [
+          7535,
+          17980
+        ],
+        "first_act3": [
+          2109,
+          4024
+        ],
+        "first_act4": [
+          396,
+          1123
+        ],
+        "second_first_picked": [
+          48,
+          3633
+        ],
+        "second_first_declined": [
+          2958,
+          8579
+        ]
+      },
+      "Bash": {
+        "overall": [
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0
+        ],
+        "first_act1": [
+          0,
+          0
+        ],
+        "first_act2": [
+          0,
+          0
+        ],
+        "first_act3": [
+          0,
+          0
+        ],
+        "first_act4": [
+          0,
+          0
+        ],
+        "second_first_picked": [
+          0,
+          0
+        ],
+        "second_first_declined": [
+          0,
+          0
+        ]
+      },
+      "Battle Trance": {
+        "overall": [
+          52718,
+          83224
+        ],
+        "first": [
+          44408,
+          55895
+        ],
+        "second": [
+          7108,
+          20407
+        ],
+        "first_act1": [
+          22280,
+          23580
+        ],
+        "first_act2": [
+          13087,
+          16944
+        ],
+        "first_act3": [
+          8554,
+          13751
+        ],
+        "first_act4": [
+          487,
+          1620
+        ],
+        "second_first_picked": [
+          5938,
+          17390
+        ],
+        "second_first_declined": [
+          1170,
+          3017
+        ]
+      },
+      "Berserk": {
+        "overall": [
+          2598,
+          63471
+        ],
+        "first": [
+          1887,
+          48389
+        ],
+        "second": [
+          612,
+          12698
+        ],
+        "first_act1": [
+          736,
+          25504
+        ],
+        "first_act2": [
+          655,
+          17703
+        ],
+        "first_act3": [
+          298,
+          4053
+        ],
+        "first_act4": [
+          198,
+          1129
+        ],
+        "second_first_picked": [
+          23,
+          503
+        ],
+        "second_first_declined": [
+          589,
+          12195
+        ]
+      },
+      "Blood for Blood": {
+        "overall": [
+          27233,
+          84633
+        ],
+        "first": [
+          23128,
+          56236
+        ],
+        "second": [
+          3379,
+          20991
+        ],
+        "first_act1": [
+          14233,
+          23990
+        ],
+        "first_act2": [
+          5551,
+          16929
+        ],
+        "first_act3": [
+          2908,
+          13603
+        ],
+        "first_act4": [
+          436,
+          1714
+        ],
+        "second_first_picked": [
+          1090,
+          9704
+        ],
+        "second_first_declined": [
+          2289,
+          11287
+        ]
+      },
+      "Bloodletting": {
+        "overall": [
+          32350,
+          83953
+        ],
+        "first": [
+          23931,
+          56251
+        ],
+        "second": [
+          6805,
+          20632
+        ],
+        "first_act1": [
+          7483,
+          23869
+        ],
+        "first_act2": [
+          8552,
+          16865
+        ],
+        "first_act3": [
+          7079,
+          13875
+        ],
+        "first_act4": [
+          817,
+          1642
+        ],
+        "second_first_picked": [
+          1999,
+          7830
+        ],
+        "second_first_declined": [
+          4806,
+          12802
+        ]
+      },
+      "Bludgeon": {
+        "overall": [
+          4572,
+          63810
+        ],
+        "first": [
+          4073,
+          48489
+        ],
+        "second": [
+          448,
+          12926
+        ],
+        "first_act1": [
+          3296,
+          25571
+        ],
+        "first_act2": [
+          529,
+          17796
+        ],
+        "first_act3": [
+          199,
+          3965
+        ],
+        "first_act4": [
+          49,
+          1157
+        ],
+        "second_first_picked": [
+          64,
+          1592
+        ],
+        "second_first_declined": [
+          384,
+          11334
+        ]
+      },
+      "Body Slam": {
+        "overall": [
+          62264,
+          230226
+        ],
+        "first": [
+          27168,
+          89385
+        ],
+        "second": [
+          19854,
+          66372
+        ],
+        "first_act1": [
+          9732,
+          53001
+        ],
+        "first_act2": [
+          10912,
+          23555
+        ],
+        "first_act3": [
+          6132,
+          11953
+        ],
+        "first_act4": [
+          392,
+          876
+        ],
+        "second_first_picked": [
+          3399,
+          17952
+        ],
+        "second_first_declined": [
+          16455,
+          48420
+        ]
+      },
+      "Brutality": {
+        "overall": [
+          18231,
+          63391
+        ],
+        "first": [
+          15135,
+          48676
+        ],
+        "second": [
+          2810,
+          12517
+        ],
+        "first_act1": [
+          6889,
+          25731
+        ],
+        "first_act2": [
+          6219,
+          17642
+        ],
+        "first_act3": [
+          1698,
+          4160
+        ],
+        "first_act4": [
+          329,
+          1143
+        ],
+        "second_first_picked": [
+          321,
+          3761
+        ],
+        "second_first_declined": [
+          2489,
+          8756
+        ]
+      },
+      "Burning Pact": {
+        "overall": [
+          60178,
+          83416
+        ],
+        "first": [
+          42611,
+          56566
+        ],
+        "second": [
+          14014,
+          20280
+        ],
+        "first_act1": [
+          15620,
+          23972
+        ],
+        "first_act2": [
+          14534,
+          17048
+        ],
+        "first_act3": [
+          11604,
+          13880
+        ],
+        "first_act4": [
+          853,
+          1666
+        ],
+        "second_first_picked": [
+          9806,
+          14733
+        ],
+        "second_first_declined": [
+          4208,
+          5547
+        ]
+      },
+      "Carnage": {
+        "overall": [
+          15281,
+          85177
+        ],
+        "first": [
+          13825,
+          56346
+        ],
+        "second": [
+          1274,
+          21114
+        ],
+        "first_act1": [
+          11803,
+          23805
+        ],
+        "first_act2": [
+          1677,
+          17018
+        ],
+        "first_act3": [
+          299,
+          13758
+        ],
+        "first_act4": [
+          46,
+          1765
+        ],
+        "second_first_picked": [
+          651,
+          6848
+        ],
+        "second_first_declined": [
+          623,
+          14266
+        ]
+      },
+      "Clash": {
+        "overall": [
+          218,
+          233089
+        ],
+        "first": [
+          177,
+          89438
+        ],
+        "second": [
+          39,
+          66843
+        ],
+        "first_act1": [
+          177,
+          53286
+        ],
+        "first_act2": [
+          0,
+          23526
+        ],
+        "first_act3": [
+          0,
+          11750
+        ],
+        "first_act4": [
+          0,
+          876
+        ],
+        "second_first_picked": [
+          1,
+          143
+        ],
+        "second_first_declined": [
+          38,
+          66700
+        ]
+      },
+      "Cleave": {
+        "overall": [
+          2535,
+          233492
+        ],
+        "first": [
+          2128,
+          89498
+        ],
+        "second": [
+          333,
+          66975
+        ],
+        "first_act1": [
+          2026,
+          53559
+        ],
+        "first_act2": [
+          102,
+          23291
+        ],
+        "first_act3": [
+          0,
+          11824
+        ],
+        "first_act4": [
+          0,
+          824
+        ],
+        "second_first_picked": [
+          18,
+          1787
+        ],
+        "second_first_declined": [
+          315,
+          65188
+        ]
+      },
+      "Clothesline": {
+        "overall": [
+          18422,
+          233042
+        ],
+        "first": [
+          12810,
+          89434
+        ],
+        "second": [
+          3394,
+          66815
+        ],
+        "first_act1": [
+          10818,
+          53363
+        ],
+        "first_act2": [
+          1347,
+          23466
+        ],
+        "first_act3": [
+          571,
+          11745
+        ],
+        "first_act4": [
+          74,
+          860
+        ],
+        "second_first_picked": [
+          233,
+          10477
+        ],
+        "second_first_declined": [
+          3161,
+          56338
+        ]
+      },
+      "Combust": {
+        "overall": [
+          2394,
+          84531
+        ],
+        "first": [
+          2063,
+          56305
+        ],
+        "second": [
+          281,
+          20952
+        ],
+        "first_act1": [
+          1568,
+          23831
+        ],
+        "first_act2": [
+          415,
+          16881
+        ],
+        "first_act3": [
+          54,
+          13925
+        ],
+        "first_act4": [
+          26,
+          1668
+        ],
+        "second_first_picked": [
+          21,
+          915
+        ],
+        "second_first_declined": [
+          260,
+          20037
+        ]
+      },
+      "Corruption": {
+        "overall": [
+          35401,
+          63376
+        ],
+        "first": [
+          32953,
+          48527
+        ],
+        "second": [
+          2232,
+          12571
+        ],
+        "first_act1": [
+          19434,
+          25683
+        ],
+        "first_act2": [
+          10993,
+          17659
+        ],
+        "first_act3": [
+          2129,
+          4062
+        ],
+        "first_act4": [
+          397,
+          1123
+        ],
+        "second_first_picked": [
+          962,
+          9174
+        ],
+        "second_first_declined": [
+          1270,
+          3397
+        ]
+      },
+      "Dark Embrace": {
+        "overall": [
+          59801,
+          83372
+        ],
+        "first": [
+          44035,
+          56381
+        ],
+        "second": [
+          12912,
+          20354
+        ],
+        "first_act1": [
+          15903,
+          23854
+        ],
+        "first_act2": [
+          15088,
+          17022
+        ],
+        "first_act3": [
+          11967,
+          13825
+        ],
+        "first_act4": [
+          1077,
+          1680
+        ],
+        "second_first_picked": [
+          8991,
+          15190
+        ],
+        "second_first_declined": [
+          3921,
+          5164
+        ]
+      },
+      "Defend_R": {
+        "overall": [
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0
+        ],
+        "first_act1": [
+          0,
+          0
+        ],
+        "first_act2": [
+          0,
+          0
+        ],
+        "first_act3": [
+          0,
+          0
+        ],
+        "first_act4": [
+          0,
+          0
+        ],
+        "second_first_picked": [
+          0,
+          0
+        ],
+        "second_first_declined": [
+          0,
+          0
+        ]
+      },
+      "Demon Form": {
+        "overall": [
+          14621,
+          63054
+        ],
+        "first": [
+          11893,
+          48663
+        ],
+        "second": [
+          2391,
+          12314
+        ],
+        "first_act1": [
+          5597,
+          25651
+        ],
+        "first_act2": [
+          4286,
+          17814
+        ],
+        "first_act3": [
+          1593,
+          4047
+        ],
+        "first_act4": [
+          417,
+          1151
+        ],
+        "second_first_picked": [
+          375,
+          3228
+        ],
+        "second_first_declined": [
+          2016,
+          9086
+        ]
+      },
+      "Disarm": {
+        "overall": [
+          51464,
+          83112
+        ],
+        "first": [
+          35317,
+          56190
+        ],
+        "second": [
+          12328,
+          20228
+        ],
+        "first_act1": [
+          13159,
+          23890
+        ],
+        "first_act2": [
+          10716,
+          16719
+        ],
+        "first_act3": [
+          10449,
+          13900
+        ],
+        "first_act4": [
+          993,
+          1681
+        ],
+        "second_first_picked": [
+          6990,
+          11989
+        ],
+        "second_first_declined": [
+          5338,
+          8239
+        ]
+      },
+      "Double Tap": {
+        "overall": [
+          834,
+          64244
+        ],
+        "first": [
+          700,
+          48899
+        ],
+        "second": [
+          127,
+          12882
+        ],
+        "first_act1": [
+          476,
+          25775
+        ],
+        "first_act2": [
+          152,
+          17863
+        ],
+        "first_act3": [
+          57,
+          4120
+        ],
+        "first_act4": [
+          15,
+          1141
+        ],
+        "second_first_picked": [
+          7,
+          224
+        ],
+        "second_first_declined": [
+          120,
+          12658
+        ]
+      },
+      "Dropkick": {
+        "overall": [
+          13041,
+          84724
+        ],
+        "first": [
+          10457,
+          56282
+        ],
+        "second": [
+          2176,
+          21017
+        ],
+        "first_act1": [
+          6281,
+          23742
+        ],
+        "first_act2": [
+          3096,
+          16870
+        ],
+        "first_act3": [
+          1006,
+          14009
+        ],
+        "first_act4": [
+          74,
+          1661
+        ],
+        "second_first_picked": [
+          747,
+          4473
+        ],
+        "second_first_declined": [
+          1429,
+          16544
+        ]
+      },
+      "Dual Wield": {
+        "overall": [
+          4209,
+          84711
+        ],
+        "first": [
+          2552,
+          56203
+        ],
+        "second": [
+          1264,
+          21071
+        ],
+        "first_act1": [
+          50,
+          23620
+        ],
+        "first_act2": [
+          1116,
+          16921
+        ],
+        "first_act3": [
+          1306,
+          13937
+        ],
+        "first_act4": [
+          80,
+          1725
+        ],
+        "second_first_picked": [
+          96,
+          667
+        ],
+        "second_first_declined": [
+          1168,
+          20404
+        ]
+      },
+      "Entrench": {
+        "overall": [
+          8056,
+          84889
+        ],
+        "first": [
+          4618,
+          56153
+        ],
+        "second": [
+          2519,
+          21119
+        ],
+        "first_act1": [
+          96,
+          23694
+        ],
+        "first_act2": [
+          1562,
+          17073
+        ],
+        "first_act3": [
+          2725,
+          13699
+        ],
+        "first_act4": [
+          235,
+          1687
+        ],
+        "second_first_picked": [
+          396,
+          1046
+        ],
+        "second_first_declined": [
+          2123,
+          20073
+        ]
+      },
+      "Evolve": {
+        "overall": [
+          34517,
+          84131
+        ],
+        "first": [
+          28631,
+          56248
+        ],
+        "second": [
+          4995,
+          20602
+        ],
+        "first_act1": [
+          11784,
+          23624
+        ],
+        "first_act2": [
+          9247,
+          17119
+        ],
+        "first_act3": [
+          6982,
+          13864
+        ],
+        "first_act4": [
+          618,
+          1641
+        ],
+        "second_first_picked": [
+          888,
+          10255
+        ],
+        "second_first_declined": [
+          4107,
+          10347
+        ]
+      },
+      "Exhume": {
+        "overall": [
+          30377,
+          62625
+        ],
+        "first": [
+          22859,
+          48522
+        ],
+        "second": [
+          6517,
+          12180
+        ],
+        "first_act1": [
+          7849,
+          25376
+        ],
+        "first_act2": [
+          11045,
+          18041
+        ],
+        "first_act3": [
+          3417,
+          3968
+        ],
+        "first_act4": [
+          548,
+          1137
+        ],
+        "second_first_picked": [
+          2417,
+          4982
+        ],
+        "second_first_declined": [
+          4100,
+          7198
+        ]
+      },
+      "Feed": {
+        "overall": [
+          41238,
+          63264
+        ],
+        "first": [
+          38440,
+          48449
+        ],
+        "second": [
+          2665,
+          12368
+        ],
+        "first_act1": [
+          20851,
+          25474
+        ],
+        "first_act2": [
+          14511,
+          17717
+        ],
+        "first_act3": [
+          3011,
+          4090
+        ],
+        "first_act4": [
+          67,
+          1168
+        ],
+        "second_first_picked": [
+          1366,
+          10270
+        ],
+        "second_first_declined": [
+          1299,
+          2098
+        ]
+      },
+      "Feel No Pain": {
+        "overall": [
+          72033,
+          82926
+        ],
+        "first": [
+          50937,
+          56267
+        ],
+        "second": [
+          16608,
+          20153
+        ],
+        "first_act1": [
+          20563,
+          23726
+        ],
+        "first_act2": [
+          15822,
+          17024
+        ],
+        "first_act3": [
+          13130,
+          13896
+        ],
+        "first_act4": [
+          1422,
+          1621
+        ],
+        "second_first_picked": [
+          14647,
+          17947
+        ],
+        "second_first_declined": [
+          1961,
+          2206
+        ]
+      },
+      "Fiend Fire": {
+        "overall": [
+          22345,
+          63421
+        ],
+        "first": [
+          20204,
+          48419
+        ],
+        "second": [
+          1935,
+          12712
+        ],
+        "first_act1": [
+          14964,
+          25652
+        ],
+        "first_act2": [
+          4218,
+          17593
+        ],
+        "first_act3": [
+          878,
+          4033
+        ],
+        "first_act4": [
+          144,
+          1141
+        ],
+        "second_first_picked": [
+          947,
+          6680
+        ],
+        "second_first_declined": [
+          988,
+          6032
+        ]
+      },
+      "Fire Breathing": {
+        "overall": [
+          16203,
+          84397
+        ],
+        "first": [
+          13515,
+          56201
+        ],
+        "second": [
+          2156,
+          20778
+        ],
+        "first_act1": [
+          9032,
+          23803
+        ],
+        "first_act2": [
+          2771,
+          16858
+        ],
+        "first_act3": [
+          1449,
+          13892
+        ],
+        "first_act4": [
+          263,
+          1648
+        ],
+        "second_first_picked": [
+          514,
+          5711
+        ],
+        "second_first_declined": [
+          1642,
+          15067
+        ]
+      },
+      "Flame Barrier": {
+        "overall": [
+          22507,
+          83638
+        ],
+        "first": [
+          16004,
+          55954
+        ],
+        "second": [
+          4893,
+          20634
+        ],
+        "first_act1": [
+          7852,
+          23476
+        ],
+        "first_act2": [
+          3993,
+          16868
+        ],
+        "first_act3": [
+          3720,
+          13880
+        ],
+        "first_act4": [
+          439,
+          1730
+        ],
+        "second_first_picked": [
+          2124,
+          6022
+        ],
+        "second_first_declined": [
+          2769,
+          14612
+        ]
+      },
+      "Flex": {
+        "overall": [
+          2043,
+          233863
+        ],
+        "first": [
+          663,
+          89603
+        ],
+        "second": [
+          688,
+          66977
+        ],
+        "first_act1": [
+          180,
+          53292
+        ],
+        "first_act2": [
+          352,
+          23578
+        ],
+        "first_act3": [
+          121,
+          11865
+        ],
+        "first_act4": [
+          10,
+          868
+        ],
+        "second_first_picked": [
+          17,
+          442
+        ],
+        "second_first_declined": [
+          671,
+          66535
+        ]
+      },
+      "Ghostly Armor": {
+        "overall": [
+          11274,
+          84471
+        ],
+        "first": [
+          8753,
+          55994
+        ],
+        "second": [
+          1972,
+          20991
+        ],
+        "first_act1": [
+          5648,
+          23604
+        ],
+        "first_act2": [
+          1856,
+          16933
+        ],
+        "first_act3": [
+          1164,
+          13767
+        ],
+        "first_act4": [
+          85,
+          1690
+        ],
+        "second_first_picked": [
+          562,
+          3700
+        ],
+        "second_first_declined": [
+          1410,
+          17291
+        ]
+      },
+      "Havoc": {
+        "overall": [
+          26903,
+          233850
+        ],
+        "first": [
+          11003,
+          89637
+        ],
+        "second": [
+          8835,
+          67110
+        ],
+        "first_act1": [
+          5172,
+          54215
+        ],
+        "first_act2": [
+          4496,
+          23277
+        ],
+        "first_act3": [
+          1300,
+          11336
+        ],
+        "first_act4": [
+          35,
+          809
+        ],
+        "second_first_picked": [
+          1421,
+          7946
+        ],
+        "second_first_declined": [
+          7414,
+          59164
+        ]
+      },
+      "Headbutt": {
+        "overall": [
+          44185,
+          231982
+        ],
+        "first": [
+          35350,
+          89203
+        ],
+        "second": [
+          7250,
+          66527
+        ],
+        "first_act1": [
+          32256,
+          53190
+        ],
+        "first_act2": [
+          2887,
+          23501
+        ],
+        "first_act3": [
+          189,
+          11640
+        ],
+        "first_act4": [
+          18,
+          872
+        ],
+        "second_first_picked": [
+          3485,
+          29653
+        ],
+        "second_first_declined": [
+          3765,
+          36874
+        ]
+      },
+      "Heavy Blade": {
+        "overall": [
+          2494,
+          232788
+        ],
+        "first": [
+          750,
+          89493
+        ],
+        "second": [
+          796,
+          66813
+        ],
+        "first_act1": [
+          100,
+          53351
+        ],
+        "first_act2": [
+          464,
+          23589
+        ],
+        "first_act3": [
+          157,
+          11678
+        ],
+        "first_act4": [
+          29,
+          875
+        ],
+        "second_first_picked": [
+          41,
+          499
+        ],
+        "second_first_declined": [
+          755,
+          66314
+        ]
+      },
+      "Hemokinesis": {
+        "overall": [
+          5753,
+          85495
+        ],
+        "first": [
+          5465,
+          56438
+        ],
+        "second": [
+          264,
+          21388
+        ],
+        "first_act1": [
+          5187,
+          24095
+        ],
+        "first_act2": [
+          252,
+          16861
+        ],
+        "first_act3": [
+          17,
+          13772
+        ],
+        "first_act4": [
+          9,
+          1710
+        ],
+        "second_first_picked": [
+          48,
+          2837
+        ],
+        "second_first_declined": [
+          216,
+          18551
+        ]
+      },
+      "Immolate": {
+        "overall": [
+          9065,
+          63757
+        ],
+        "first": [
+          8786,
+          48539
+        ],
+        "second": [
+          269,
+          12698
+        ],
+        "first_act1": [
+          8295,
+          25639
+        ],
+        "first_act2": [
+          465,
+          17722
+        ],
+        "first_act3": [
+          18,
+          4039
+        ],
+        "first_act4": [
+          8,
+          1139
+        ],
+        "second_first_picked": [
+          61,
+          3433
+        ],
+        "second_first_declined": [
+          208,
+          9265
+        ]
+      },
+      "Impervious": {
+        "overall": [
+          40268,
+          62765
+        ],
+        "first": [
+          31345,
+          48653
+        ],
+        "second": [
+          7723,
+          12223
+        ],
+        "first_act1": [
+          15544,
+          25655
+        ],
+        "first_act2": [
+          11539,
+          17713
+        ],
+        "first_act3": [
+          3580,
+          4144
+        ],
+        "first_act4": [
+          682,
+          1141
+        ],
+        "second_first_picked": [
+          4901,
+          7969
+        ],
+        "second_first_declined": [
+          2822,
+          4254
+        ]
+      },
+      "Infernal Blade": {
+        "overall": [
+          12335,
+          84728
+        ],
+        "first": [
+          10662,
+          56261
+        ],
+        "second": [
+          1473,
+          21014
+        ],
+        "first_act1": [
+          8682,
+          23679
+        ],
+        "first_act2": [
+          1757,
+          16959
+        ],
+        "first_act3": [
+          216,
+          13976
+        ],
+        "first_act4": [
+          7,
+          1647
+        ],
+        "second_first_picked": [
+          665,
+          5109
+        ],
+        "second_first_declined": [
+          808,
+          15905
+        ]
+      },
+      "Inflame": {
+        "overall": [
+          23280,
+          84078
+        ],
+        "first": [
+          18474,
+          56002
+        ],
+        "second": [
+          3759,
+          20773
+        ],
+        "first_act1": [
+          11271,
+          23511
+        ],
+        "first_act2": [
+          4283,
+          16955
+        ],
+        "first_act3": [
+          2578,
+          13817
+        ],
+        "first_act4": [
+          342,
+          1719
+        ],
+        "second_first_picked": [
+          1638,
+          7717
+        ],
+        "second_first_declined": [
+          2121,
+          13056
+        ]
+      },
+      "Intimidate": {
+        "overall": [
+          38547,
+          83882
+        ],
+        "first": [
+          26345,
+          56164
+        ],
+        "second": [
+          9490,
+          20680
+        ],
+        "first_act1": [
+          9625,
+          23691
+        ],
+        "first_act2": [
+          8757,
+          17005
+        ],
+        "first_act3": [
+          7510,
+          13788
+        ],
+        "first_act4": [
+          453,
+          1680
+        ],
+        "second_first_picked": [
+          4530,
+          9177
+        ],
+        "second_first_declined": [
+          4960,
+          11503
+        ]
+      },
+      "Iron Wave": {
+        "overall": [
+          17754,
+          232643
+        ],
+        "first": [
+          11744,
+          89410
+        ],
+        "second": [
+          3280,
+          66803
+        ],
+        "first_act1": [
+          10219,
+          53581
+        ],
+        "first_act2": [
+          920,
+          23295
+        ],
+        "first_act3": [
+          515,
+          11657
+        ],
+        "first_act4": [
+          90,
+          877
+        ],
+        "second_first_picked": [
+          479,
+          9645
+        ],
+        "second_first_declined": [
+          2801,
+          57158
+        ]
+      },
+      "Juggernaut": {
+        "overall": [
+          9857,
+          63587
+        ],
+        "first": [
+          7691,
+          48738
+        ],
+        "second": [
+          1858,
+          12571
+        ],
+        "first_act1": [
+          3615,
+          25644
+        ],
+        "first_act2": [
+          2748,
+          17949
+        ],
+        "first_act3": [
+          916,
+          3978
+        ],
+        "first_act4": [
+          412,
+          1167
+        ],
+        "second_first_picked": [
+          314,
+          2020
+        ],
+        "second_first_declined": [
+          1544,
+          10551
+        ]
+      },
+      "Limit Break": {
+        "overall": [
+          6728,
+          63538
+        ],
+        "first": [
+          4684,
+          48651
+        ],
+        "second": [
+          1718,
+          12590
+        ],
+        "first_act1": [
+          971,
+          25633
+        ],
+        "first_act2": [
+          2338,
+          17940
+        ],
+        "first_act3": [
+          1105,
+          4006
+        ],
+        "first_act4": [
+          270,
+          1072
+        ],
+        "second_first_picked": [
+          348,
+          934
+        ],
+        "second_first_declined": [
+          1370,
+          11656
+        ]
+      },
+      "Metallicize": {
+        "overall": [
+          20624,
+          84266
+        ],
+        "first": [
+          16839,
+          56053
+        ],
+        "second": [
+          3112,
+          20872
+        ],
+        "first_act1": [
+          12697,
+          23379
+        ],
+        "first_act2": [
+          2902,
+          17095
+        ],
+        "first_act3": [
+          1023,
+          13857
+        ],
+        "first_act4": [
+          217,
+          1722
+        ],
+        "second_first_picked": [
+          1757,
+          7602
+        ],
+        "second_first_declined": [
+          1355,
+          13270
+        ]
+      },
+      "Offering": {
+        "overall": [
+          54494,
+          62389
+        ],
+        "first": [
+          43548,
+          48199
+        ],
+        "second": [
+          9607,
+          12217
+        ],
+        "first_act1": [
+          23615,
+          25476
+        ],
+        "first_act2": [
+          15132,
+          17466
+        ],
+        "first_act3": [
+          3903,
+          4183
+        ],
+        "first_act4": [
+          898,
+          1074
+        ],
+        "second_first_picked": [
+          8841,
+          11294
+        ],
+        "second_first_declined": [
+          766,
+          923
+        ]
+      },
+      "Perfected Strike": {
+        "overall": [
+          1244,
+          233595
+        ],
+        "first": [
+          944,
+          89491
+        ],
+        "second": [
+          225,
+          66903
+        ],
+        "first_act1": [
+          869,
+          54128
+        ],
+        "first_act2": [
+          74,
+          23151
+        ],
+        "first_act3": [
+          1,
+          11388
+        ],
+        "first_act4": [
+          0,
+          824
+        ],
+        "second_first_picked": [
+          13,
+          799
+        ],
+        "second_first_declined": [
+          212,
+          66104
+        ]
+      },
+      "Pommel Strike": {
+        "overall": [
+          100077,
+          231729
+        ],
+        "first": [
+          62452,
+          89409
+        ],
+        "second": [
+          25757,
+          66917
+        ],
+        "first_act1": [
+          43869,
+          53905
+        ],
+        "first_act2": [
+          13410,
+          23380
+        ],
+        "first_act3": [
+          4939,
+          11297
+        ],
+        "first_act4": [
+          234,
+          827
+        ],
+        "second_first_picked": [
+          18118,
+          48731
+        ],
+        "second_first_declined": [
+          7639,
+          18186
+        ]
+      },
+      "Power Through": {
+        "overall": [
+          38843,
+          84393
+        ],
+        "first": [
+          32000,
+          56611
+        ],
+        "second": [
+          5756,
+          20668
+        ],
+        "first_act1": [
+          16168,
+          23975
+        ],
+        "first_act2": [
+          8920,
+          17093
+        ],
+        "first_act3": [
+          6419,
+          13908
+        ],
+        "first_act4": [
+          493,
+          1635
+        ],
+        "second_first_picked": [
+          2754,
+          12156
+        ],
+        "second_first_declined": [
+          3002,
+          8512
+        ]
+      },
+      "Pummel": {
+        "overall": [
+          5796,
+          84753
+        ],
+        "first": [
+          4929,
+          56183
+        ],
+        "second": [
+          769,
+          21103
+        ],
+        "first_act1": [
+          3969,
+          23992
+        ],
+        "first_act2": [
+          859,
+          16778
+        ],
+        "first_act3": [
+          73,
+          13750
+        ],
+        "first_act4": [
+          28,
+          1663
+        ],
+        "second_first_picked": [
+          262,
+          2358
+        ],
+        "second_first_declined": [
+          507,
+          18745
+        ]
+      },
+      "Rage": {
+        "overall": [
+          16126,
+          84876
+        ],
+        "first": [
+          11782,
+          56480
+        ],
+        "second": [
+          3442,
+          21010
+        ],
+        "first_act1": [
+          4428,
+          23960
+        ],
+        "first_act2": [
+          3814,
+          16894
+        ],
+        "first_act3": [
+          3118,
+          13939
+        ],
+        "first_act4": [
+          422,
+          1687
+        ],
+        "second_first_picked": [
+          697,
+          4038
+        ],
+        "second_first_declined": [
+          2745,
+          16972
+        ]
+      },
+      "Rampage": {
+        "overall": [
+          5058,
+          85114
+        ],
+        "first": [
+          4286,
+          56396
+        ],
+        "second": [
+          617,
+          21068
+        ],
+        "first_act1": [
+          3224,
+          23967
+        ],
+        "first_act2": [
+          584,
+          16841
+        ],
+        "first_act3": [
+          407,
+          13921
+        ],
+        "first_act4": [
+          71,
+          1667
+        ],
+        "second_first_picked": [
+          24,
+          1917
+        ],
+        "second_first_declined": [
+          593,
+          19151
+        ]
+      },
+      "Reaper": {
+        "overall": [
+          42811,
+          63202
+        ],
+        "first": [
+          36742,
+          48688
+        ],
+        "second": [
+          5472,
+          12387
+        ],
+        "first_act1": [
+          19715,
+          25615
+        ],
+        "first_act2": [
+          13440,
+          17782
+        ],
+        "first_act3": [
+          3189,
+          4136
+        ],
+        "first_act4": [
+          398,
+          1155
+        ],
+        "second_first_picked": [
+          3827,
+          9731
+        ],
+        "second_first_declined": [
+          1645,
+          2656
+        ]
+      },
+      "Reckless Charge": {
+        "overall": [
+          21148,
+          84213
+        ],
+        "first": [
+          17025,
+          56319
+        ],
+        "second": [
+          3413,
+          20680
+        ],
+        "first_act1": [
+          8585,
+          23665
+        ],
+        "first_act2": [
+          4690,
+          17031
+        ],
+        "first_act3": [
+          3336,
+          13938
+        ],
+        "first_act4": [
+          414,
+          1685
+        ],
+        "second_first_picked": [
+          725,
+          6478
+        ],
+        "second_first_declined": [
+          2688,
+          14202
+        ]
+      },
+      "Rupture": {
+        "overall": [
+          6045,
+          85304
+        ],
+        "first": [
+          3638,
+          56515
+        ],
+        "second": [
+          1756,
+          21104
+        ],
+        "first_act1": [
+          308,
+          23954
+        ],
+        "first_act2": [
+          1270,
+          17079
+        ],
+        "first_act3": [
+          1758,
+          13777
+        ],
+        "first_act4": [
+          302,
+          1705
+        ],
+        "second_first_picked": [
+          148,
+          839
+        ],
+        "second_first_declined": [
+          1608,
+          20265
+        ]
+      },
+      "Searing Blow": {
+        "overall": [
+          21,
+          85739
+        ],
+        "first": [
+          15,
+          56598
+        ],
+        "second": [
+          6,
+          21352
+        ],
+        "first_act1": [
+          1,
+          23820
+        ],
+        "first_act2": [
+          12,
+          17108
+        ],
+        "first_act3": [
+          1,
+          13918
+        ],
+        "first_act4": [
+          1,
+          1752
+        ],
+        "second_first_picked": [
+          0,
+          5
+        ],
+        "second_first_declined": [
+          6,
+          21347
+        ]
+      },
+      "Second Wind": {
+        "overall": [
+          63917,
+          83246
+        ],
+        "first": [
+          47996,
+          56483
+        ],
+        "second": [
+          12746,
+          20210
+        ],
+        "first_act1": [
+          19328,
+          23754
+        ],
+        "first_act2": [
+          14805,
+          17016
+        ],
+        "first_act3": [
+          12621,
+          13983
+        ],
+        "first_act4": [
+          1242,
+          1730
+        ],
+        "second_first_picked": [
+          10088,
+          16890
+        ],
+        "second_first_declined": [
+          2658,
+          3320
+        ]
+      },
+      "Seeing Red": {
+        "overall": [
+          37881,
+          83692
+        ],
+        "first": [
+          25839,
+          56265
+        ],
+        "second": [
+          9246,
+          20505
+        ],
+        "first_act1": [
+          8974,
+          23762
+        ],
+        "first_act2": [
+          9170,
+          17059
+        ],
+        "first_act3": [
+          7185,
+          13815
+        ],
+        "first_act4": [
+          510,
+          1629
+        ],
+        "second_first_picked": [
+          4410,
+          8896
+        ],
+        "second_first_declined": [
+          4836,
+          11609
+        ]
+      },
+      "Sentinel": {
+        "overall": [
+          14000,
+          84525
+        ],
+        "first": [
+          8564,
+          56300
+        ],
+        "second": [
+          4051,
+          20980
+        ],
+        "first_act1": [
+          812,
+          23678
+        ],
+        "first_act2": [
+          3851,
+          16919
+        ],
+        "first_act3": [
+          3601,
+          14029
+        ],
+        "first_act4": [
+          300,
+          1674
+        ],
+        "second_first_picked": [
+          841,
+          2429
+        ],
+        "second_first_declined": [
+          3210,
+          18551
+        ]
+      },
+      "Sever Soul": {
+        "overall": [
+          15505,
+          84560
+        ],
+        "first": [
+          13150,
+          56163
+        ],
+        "second": [
+          2005,
+          20884
+        ],
+        "first_act1": [
+          7731,
+          23557
+        ],
+        "first_act2": [
+          3266,
+          17077
+        ],
+        "first_act3": [
+          1986,
+          13846
+        ],
+        "first_act4": [
+          167,
+          1683
+        ],
+        "second_first_picked": [
+          220,
+          5366
+        ],
+        "second_first_declined": [
+          1785,
+          15518
+        ]
+      },
+      "Shockwave": {
+        "overall": [
+          66366,
+          83077
+        ],
+        "first": [
+          50761,
+          56098
+        ],
+        "second": [
+          13181,
+          20319
+        ],
+        "first_act1": [
+          22446,
+          23744
+        ],
+        "first_act2": [
+          14849,
+          16757
+        ],
+        "first_act3": [
+          12180,
+          13896
+        ],
+        "first_act4": [
+          1286,
+          1701
+        ],
+        "second_first_picked": [
+          11933,
+          18709
+        ],
+        "second_first_declined": [
+          1248,
+          1610
+        ]
+      },
+      "Shrug It Off": {
+        "overall": [
+          126846,
+          229823
+        ],
+        "first": [
+          58736,
+          89297
+        ],
+        "second": [
+          36227,
+          66243
+        ],
+        "first_act1": [
+          36703,
+          53276
+        ],
+        "first_act2": [
+          14695,
+          23311
+        ],
+        "first_act3": [
+          7036,
+          11841
+        ],
+        "first_act4": [
+          302,
+          869
+        ],
+        "second_first_picked": [
+          23962,
+          44212
+        ],
+        "second_first_declined": [
+          12265,
+          22031
+        ]
+      },
+      "Spot Weakness": {
+        "overall": [
+          36310,
+          83969
+        ],
+        "first": [
+          28005,
+          56148
+        ],
+        "second": [
+          6556,
+          20746
+        ],
+        "first_act1": [
+          12986,
+          23655
+        ],
+        "first_act2": [
+          8371,
+          17054
+        ],
+        "first_act3": [
+          6104,
+          13663
+        ],
+        "first_act4": [
+          544,
+          1776
+        ],
+        "second_first_picked": [
+          3282,
+          10541
+        ],
+        "second_first_declined": [
+          3274,
+          10205
+        ]
+      },
+      "Strike_R": {
+        "overall": [
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0
+        ],
+        "first_act1": [
+          0,
+          0
+        ],
+        "first_act2": [
+          0,
+          0
+        ],
+        "first_act3": [
+          0,
+          0
+        ],
+        "first_act4": [
+          0,
+          0
+        ],
+        "second_first_picked": [
+          0,
+          0
+        ],
+        "second_first_declined": [
+          0,
+          0
+        ]
+      },
+      "Sword Boomerang": {
+        "overall": [
+          1276,
+          232892
+        ],
+        "first": [
+          556,
+          89403
+        ],
+        "second": [
+          327,
+          66863
+        ],
+        "first_act1": [
+          441,
+          53582
+        ],
+        "first_act2": [
+          52,
+          23258
+        ],
+        "first_act3": [
+          43,
+          11702
+        ],
+        "first_act4": [
+          20,
+          861
+        ],
+        "second_first_picked": [
+          5,
+          420
+        ],
+        "second_first_declined": [
+          322,
+          66443
+        ]
+      },
+      "Thunderclap": {
+        "overall": [
+          3319,
+          233717
+        ],
+        "first": [
+          1986,
+          89460
+        ],
+        "second": [
+          864,
+          66963
+        ],
+        "first_act1": [
+          1441,
+          53532
+        ],
+        "first_act2": [
+          488,
+          23440
+        ],
+        "first_act3": [
+          54,
+          11642
+        ],
+        "first_act4": [
+          3,
+          846
+        ],
+        "second_first_picked": [
+          33,
+          1573
+        ],
+        "second_first_declined": [
+          831,
+          65390
+        ]
+      },
+      "True Grit": {
+        "overall": [
+          37095,
+          232741
+        ],
+        "first": [
+          11576,
+          89547
+        ],
+        "second": [
+          11921,
+          66997
+        ],
+        "first_act1": [
+          3465,
+          53987
+        ],
+        "first_act2": [
+          4826,
+          23196
+        ],
+        "first_act3": [
+          3155,
+          11494
+        ],
+        "first_act4": [
+          130,
+          870
+        ],
+        "second_first_picked": [
+          1457,
+          7427
+        ],
+        "second_first_declined": [
+          10464,
+          59570
+        ]
+      },
+      "Twin Strike": {
+        "overall": [
+          11135,
+          233534
+        ],
+        "first": [
+          9262,
+          89559
+        ],
+        "second": [
+          1503,
+          67225
+        ],
+        "first_act1": [
+          8941,
+          53749
+        ],
+        "first_act2": [
+          311,
+          23248
+        ],
+        "first_act3": [
+          5,
+          11668
+        ],
+        "first_act4": [
+          5,
+          894
+        ],
+        "second_first_picked": [
+          345,
+          7956
+        ],
+        "second_first_declined": [
+          1158,
+          59269
+        ]
+      },
+      "Uppercut": {
+        "overall": [
+          26015,
+          84643
+        ],
+        "first": [
+          22159,
+          56088
+        ],
+        "second": [
+          3097,
+          21060
+        ],
+        "first_act1": [
+          14160,
+          23889
+        ],
+        "first_act2": [
+          4136,
+          16898
+        ],
+        "first_act3": [
+          3297,
+          13563
+        ],
+        "first_act4": [
+          566,
+          1738
+        ],
+        "second_first_picked": [
+          886,
+          9373
+        ],
+        "second_first_declined": [
+          2211,
+          11687
+        ]
+      },
+      "Warcry": {
+        "overall": [
+          51746,
+          231676
+        ],
+        "first": [
+          15722,
+          89491
+        ],
+        "second": [
+          16830,
+          66527
+        ],
+        "first_act1": [
+          4569,
+          53700
+        ],
+        "first_act2": [
+          6972,
+          23172
+        ],
+        "first_act3": [
+          4051,
+          11775
+        ],
+        "first_act4": [
+          130,
+          844
+        ],
+        "second_first_picked": [
+          3677,
+          10029
+        ],
+        "second_first_declined": [
+          13153,
+          56498
+        ]
+      },
+      "Whirlwind": {
+        "overall": [
+          5006,
+          84977
+        ],
+        "first": [
+          4607,
+          56172
+        ],
+        "second": [
+          353,
+          21061
+        ],
+        "first_act1": [
+          3845,
+          23880
+        ],
+        "first_act2": [
+          712,
+          17040
+        ],
+        "first_act3": [
+          43,
+          13636
+        ],
+        "first_act4": [
+          7,
+          1616
+        ],
+        "second_first_picked": [
+          19,
+          2235
+        ],
+        "second_first_declined": [
+          334,
+          18826
+        ]
+      },
+      "Wild Strike": {
+        "overall": [
+          5034,
+          233897
+        ],
+        "first": [
+          3906,
+          89534
+        ],
+        "second": [
+          747,
+          67110
+        ],
+        "first_act1": [
+          3515,
+          53661
+        ],
+        "first_act2": [
+          322,
+          23463
+        ],
+        "first_act3": [
+          57,
+          11553
+        ],
+        "first_act4": [
+          12,
+          857
+        ],
+        "second_first_picked": [
+          21,
+          3246
+        ],
+        "second_first_declined": [
+          726,
+          63864
+        ]
+      }
+    },
+    "opened": {
+      "Anger": {
+        "overall": [
+          29725,
+          164784
+        ],
+        "first": [
+          26340,
+          80108
+        ],
+        "second": [
+          2922,
+          48554
+        ],
+        "first_act1": [
+          24712,
+          48977
+        ],
+        "first_act2": [
+          1485,
+          18000
+        ],
+        "first_act3": [
+          134,
+          12268
+        ],
+        "first_act4": [
+          9,
+          863
+        ],
+        "second_first_picked": [
+          747,
+          18990
+        ],
+        "second_first_declined": [
+          2175,
+          29564
+        ]
+      },
+      "Armaments": {
+        "overall": [
+          54530,
+          179682
+        ],
+        "first": [
+          38762,
+          83852
+        ],
+        "second": [
+          10547,
+          53543
+        ],
+        "first_act1": [
+          28328,
+          51393
+        ],
+        "first_act2": [
+          6979,
+          19774
+        ],
+        "first_act3": [
+          3222,
+          11850
+        ],
+        "first_act4": [
+          233,
+          835
+        ],
+        "second_first_picked": [
+          2006,
+          25619
+        ],
+        "second_first_declined": [
+          8541,
+          27924
+        ]
+      },
+      "Barricade": {
+        "overall": [
+          19194,
+          55200
+        ],
+        "first": [
+          16133,
+          44596
+        ],
+        "second": [
+          2829,
+          9436
+        ],
+        "first_act1": [
+          5865,
+          23459
+        ],
+        "first_act2": [
+          7665,
+          16548
+        ],
+        "first_act3": [
+          2191,
+          3770
+        ],
+        "first_act4": [
+          412,
+          819
+        ],
+        "second_first_picked": [
+          49,
+          2667
+        ],
+        "second_first_declined": [
+          2780,
+          6769
+        ]
+      },
+      "Bash": {
+        "overall": [
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0
+        ],
+        "first_act1": [
+          0,
+          0
+        ],
+        "first_act2": [
+          0,
+          0
+        ],
+        "first_act3": [
+          0,
+          0
+        ],
+        "first_act4": [
+          0,
+          0
+        ],
+        "second_first_picked": [
+          0,
+          0
+        ],
+        "second_first_declined": [
+          0,
+          0
+        ]
+      },
+      "Battle Trance": {
+        "overall": [
+          52718,
+          77102
+        ],
+        "first": [
+          44471,
+          54410
+        ],
+        "second": [
+          7143,
+          17818
+        ],
+        "first_act1": [
+          22284,
+          23563
+        ],
+        "first_act2": [
+          13101,
+          16438
+        ],
+        "first_act3": [
+          8597,
+          13329
+        ],
+        "first_act4": [
+          489,
+          1080
+        ],
+        "second_first_picked": [
+          6021,
+          15385
+        ],
+        "second_first_declined": [
+          1122,
+          2433
+        ]
+      },
+      "Berserk": {
+        "overall": [
+          2598,
+          50774
+        ],
+        "first": [
+          1970,
+          41153
+        ],
+        "second": [
+          551,
+          8509
+        ],
+        "first_act1": [
+          737,
+          22225
+        ],
+        "first_act2": [
+          687,
+          14751
+        ],
+        "first_act3": [
+          325,
+          3376
+        ],
+        "first_act4": [
+          221,
+          801
+        ],
+        "second_first_picked": [
+          24,
+          423
+        ],
+        "second_first_declined": [
+          527,
+          8086
+        ]
+      },
+      "Blood for Blood": {
+        "overall": [
+          27233,
+          66783
+        ],
+        "first": [
+          23484,
+          48965
+        ],
+        "second": [
+          3209,
+          14335
+        ],
+        "first_act1": [
+          14239,
+          22922
+        ],
+        "first_act2": [
+          5668,
+          13666
+        ],
+        "first_act3": [
+          3098,
+          11118
+        ],
+        "first_act4": [
+          479,
+          1259
+        ],
+        "second_first_picked": [
+          1152,
+          7357
+        ],
+        "second_first_declined": [
+          2057,
+          6978
+        ]
+      },
+      "Bloodletting": {
+        "overall": [
+          32350,
+          69905
+        ],
+        "first": [
+          24712,
+          50796
+        ],
+        "second": [
+          6393,
+          15298
+        ],
+        "first_act1": [
+          7529,
+          21746
+        ],
+        "first_act2": [
+          8810,
+          14879
+        ],
+        "first_act3": [
+          7490,
+          12756
+        ],
+        "first_act4": [
+          883,
+          1415
+        ],
+        "second_first_picked": [
+          2117,
+          6241
+        ],
+        "second_first_declined": [
+          4276,
+          9057
+        ]
+      },
+      "Bludgeon": {
+        "overall": [
+          4572,
+          50802
+        ],
+        "first": [
+          4117,
+          41142
+        ],
+        "second": [
+          417,
+          8582
+        ],
+        "first_act1": [
+          3301,
+          22737
+        ],
+        "first_act2": [
+          548,
+          14517
+        ],
+        "first_act3": [
+          213,
+          3172
+        ],
+        "first_act4": [
+          55,
+          716
+        ],
+        "second_first_picked": [
+          64,
+          1341
+        ],
+        "second_first_declined": [
+          353,
+          7241
+        ]
+      },
+      "Body Slam": {
+        "overall": [
+          62264,
+          181560
+        ],
+        "first": [
+          30193,
+          84734
+        ],
+        "second": [
+          20179,
+          54374
+        ],
+        "first_act1": [
+          10026,
+          47725
+        ],
+        "first_act2": [
+          12132,
+          22636
+        ],
+        "first_act3": [
+          7523,
+          13334
+        ],
+        "first_act4": [
+          512,
+          1039
+        ],
+        "second_first_picked": [
+          4081,
+          15887
+        ],
+        "second_first_declined": [
+          16098,
+          38487
+        ]
+      },
+      "Brutality": {
+        "overall": [
+          18231,
+          56295
+        ],
+        "first": [
+          15272,
+          45008
+        ],
+        "second": [
+          2715,
+          9963
+        ],
+        "first_act1": [
+          6906,
+          24285
+        ],
+        "first_act2": [
+          6292,
+          16096
+        ],
+        "first_act3": [
+          1735,
+          3837
+        ],
+        "first_act4": [
+          339,
+          790
+        ],
+        "second_first_picked": [
+          328,
+          3021
+        ],
+        "second_first_declined": [
+          2387,
+          6942
+        ]
+      },
+      "Burning Pact": {
+        "overall": [
+          60178,
+          81147
+        ],
+        "first": [
+          42641,
+          56002
+        ],
+        "second": [
+          14035,
+          19361
+        ],
+        "first_act1": [
+          15622,
+          23946
+        ],
+        "first_act2": [
+          14537,
+          16948
+        ],
+        "first_act3": [
+          11627,
+          13770
+        ],
+        "first_act4": [
+          855,
+          1338
+        ],
+        "second_first_picked": [
+          9849,
+          14031
+        ],
+        "second_first_declined": [
+          4186,
+          5330
+        ]
+      },
+      "Carnage": {
+        "overall": [
+          15281,
+          63707
+        ],
+        "first": [
+          13905,
+          46459
+        ],
+        "second": [
+          1231,
+          13642
+        ],
+        "first_act1": [
+          11810,
+          21977
+        ],
+        "first_act2": [
+          1715,
+          12259
+        ],
+        "first_act3": [
+          323,
+          11036
+        ],
+        "first_act4": [
+          57,
+          1187
+        ],
+        "second_first_picked": [
+          664,
+          5447
+        ],
+        "second_first_declined": [
+          567,
+          8195
+        ]
+      },
+      "Clash": {
+        "overall": [
+          218,
+          158712
+        ],
+        "first": [
+          179,
+          78351
+        ],
+        "second": [
+          37,
+          46606
+        ],
+        "first_act1": [
+          179,
+          44181
+        ],
+        "first_act2": [
+          0,
+          19314
+        ],
+        "first_act3": [
+          0,
+          13828
+        ],
+        "first_act4": [
+          0,
+          1028
+        ],
+        "second_first_picked": [
+          1,
+          120
+        ],
+        "second_first_declined": [
+          36,
+          46486
+        ]
+      },
+      "Cleave": {
+        "overall": [
+          2535,
+          160824
+        ],
+        "first": [
+          2158,
+          78816
+        ],
+        "second": [
+          322,
+          47170
+        ],
+        "first_act1": [
+          2042,
+          45518
+        ],
+        "first_act2": [
+          115,
+          18851
+        ],
+        "first_act3": [
+          1,
+          13488
+        ],
+        "first_act4": [
+          0,
+          959
+        ],
+        "second_first_picked": [
+          19,
+          1566
+        ],
+        "second_first_declined": [
+          303,
+          45604
+        ]
+      },
+      "Clothesline": {
+        "overall": [
+          18422,
+          166063
+        ],
+        "first": [
+          13290,
+          80132
+        ],
+        "second": [
+          3429,
+          48991
+        ],
+        "first_act1": [
+          10850,
+          47594
+        ],
+        "first_act2": [
+          1542,
+          18777
+        ],
+        "first_act3": [
+          780,
+          12888
+        ],
+        "first_act4": [
+          118,
+          873
+        ],
+        "second_first_picked": [
+          279,
+          9127
+        ],
+        "second_first_declined": [
+          3150,
+          39864
+        ]
+      },
+      "Combust": {
+        "overall": [
+          2394,
+          58558
+        ],
+        "first": [
+          2119,
+          43835
+        ],
+        "second": [
+          242,
+          11974
+        ],
+        "first_act1": [
+          1585,
+          19538
+        ],
+        "first_act2": [
+          441,
+          11692
+        ],
+        "first_act3": [
+          60,
+          11419
+        ],
+        "first_act4": [
+          33,
+          1186
+        ],
+        "second_first_picked": [
+          22,
+          703
+        ],
+        "second_first_declined": [
+          220,
+          11271
+        ]
+      },
+      "Corruption": {
+        "overall": [
+          35401,
+          57664
+        ],
+        "first": [
+          32982,
+          46103
+        ],
+        "second": [
+          2223,
+          10150
+        ],
+        "first_act1": [
+          19440,
+          25463
+        ],
+        "first_act2": [
+          11002,
+          16338
+        ],
+        "first_act3": [
+          2139,
+          3583
+        ],
+        "first_act4": [
+          401,
+          719
+        ],
+        "second_first_picked": [
+          976,
+          7649
+        ],
+        "second_first_declined": [
+          1247,
+          2501
+        ]
+      },
+      "Dark Embrace": {
+        "overall": [
+          59801,
+          80320
+        ],
+        "first": [
+          44157,
+          55657
+        ],
+        "second": [
+          12907,
+          19112
+        ],
+        "first_act1": [
+          15912,
+          23753
+        ],
+        "first_act2": [
+          15131,
+          16829
+        ],
+        "first_act3": [
+          12030,
+          13673
+        ],
+        "first_act4": [
+          1084,
+          1402
+        ],
+        "second_first_picked": [
+          9083,
+          14290
+        ],
+        "second_first_declined": [
+          3824,
+          4822
+        ]
+      },
+      "Defend_R": {
+        "overall": [
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0
+        ],
+        "first_act1": [
+          0,
+          0
+        ],
+        "first_act2": [
+          0,
+          0
+        ],
+        "first_act3": [
+          0,
+          0
+        ],
+        "first_act4": [
+          0,
+          0
+        ],
+        "second_first_picked": [
+          0,
+          0
+        ],
+        "second_first_declined": [
+          0,
+          0
+        ]
+      },
+      "Demon Form": {
+        "overall": [
+          14621,
+          53844
+        ],
+        "first": [
+          12069,
+          43407
+        ],
+        "second": [
+          2270,
+          9252
+        ],
+        "first_act1": [
+          5601,
+          23492
+        ],
+        "first_act2": [
+          4364,
+          15488
+        ],
+        "first_act3": [
+          1663,
+          3556
+        ],
+        "first_act4": [
+          441,
+          871
+        ],
+        "second_first_picked": [
+          386,
+          2694
+        ],
+        "second_first_declined": [
+          1884,
+          6558
+        ]
+      },
+      "Disarm": {
+        "overall": [
+          51464,
+          78789
+        ],
+        "first": [
+          35629,
+          54724
+        ],
+        "second": [
+          12248,
+          18559
+        ],
+        "first_act1": [
+          13169,
+          23658
+        ],
+        "first_act2": [
+          10758,
+          16051
+        ],
+        "first_act3": [
+          10689,
+          13618
+        ],
+        "first_act4": [
+          1013,
+          1397
+        ],
+        "second_first_picked": [
+          7139,
+          11177
+        ],
+        "second_first_declined": [
+          5109,
+          7382
+        ]
+      },
+      "Double Tap": {
+        "overall": [
+          834,
+          50424
+        ],
+        "first": [
+          715,
+          41072
+        ],
+        "second": [
+          113,
+          8301
+        ],
+        "first_act1": [
+          478,
+          22428
+        ],
+        "first_act2": [
+          160,
+          14625
+        ],
+        "first_act3": [
+          61,
+          3334
+        ],
+        "first_act4": [
+          16,
+          685
+        ],
+        "second_first_picked": [
+          7,
+          185
+        ],
+        "second_first_declined": [
+          106,
+          8116
+        ]
+      },
+      "Dropkick": {
+        "overall": [
+          13041,
+          63733
+        ],
+        "first": [
+          10633,
+          46732
+        ],
+        "second": [
+          2080,
+          13540
+        ],
+        "first_act1": [
+          6293,
+          21321
+        ],
+        "first_act2": [
+          3176,
+          12816
+        ],
+        "first_act3": [
+          1080,
+          11461
+        ],
+        "first_act4": [
+          84,
+          1134
+        ],
+        "second_first_picked": [
+          764,
+          3589
+        ],
+        "second_first_declined": [
+          1316,
+          9951
+        ]
+      },
+      "Dual Wield": {
+        "overall": [
+          4209,
+          59712
+        ],
+        "first": [
+          2891,
+          44419
+        ],
+        "second": [
+          1056,
+          12341
+        ],
+        "first_act1": [
+          51,
+          18786
+        ],
+        "first_act2": [
+          1234,
+          12254
+        ],
+        "first_act3": [
+          1508,
+          12035
+        ],
+        "first_act4": [
+          98,
+          1344
+        ],
+        "second_first_picked": [
+          104,
+          602
+        ],
+        "second_first_declined": [
+          952,
+          11739
+        ]
+      },
+      "Entrench": {
+        "overall": [
+          8056,
+          61370
+        ],
+        "first": [
+          5179,
+          45150
+        ],
+        "second": [
+          2287,
+          12981
+        ],
+        "first_act1": [
+          101,
+          19010
+        ],
+        "first_act2": [
+          1688,
+          12611
+        ],
+        "first_act3": [
+          3113,
+          12137
+        ],
+        "first_act4": [
+          277,
+          1392
+        ],
+        "second_first_picked": [
+          438,
+          972
+        ],
+        "second_first_declined": [
+          1849,
+          12009
+        ]
+      },
+      "Evolve": {
+        "overall": [
+          34517,
+          72229
+        ],
+        "first": [
+          28981,
+          52498
+        ],
+        "second": [
+          4852,
+          15723
+        ],
+        "first_act1": [
+          11793,
+          22898
+        ],
+        "first_act2": [
+          9371,
+          15412
+        ],
+        "first_act3": [
+          7174,
+          12867
+        ],
+        "first_act4": [
+          643,
+          1321
+        ],
+        "second_first_picked": [
+          972,
+          7673
+        ],
+        "second_first_declined": [
+          3880,
+          8050
+        ]
+      },
+      "Exhume": {
+        "overall": [
+          30377,
+          60248
+        ],
+        "first": [
+          23040,
+          47309
+        ],
+        "second": [
+          6392,
+          11297
+        ],
+        "first_act1": [
+          7862,
+          24339
+        ],
+        "first_act2": [
+          11153,
+          18068
+        ],
+        "first_act3": [
+          3465,
+          4005
+        ],
+        "first_act4": [
+          560,
+          897
+        ],
+        "second_first_picked": [
+          2433,
+          4748
+        ],
+        "second_first_declined": [
+          3959,
+          6549
+        ]
+      },
+      "Feed": {
+        "overall": [
+          41238,
+          60108
+        ],
+        "first": [
+          38444,
+          47652
+        ],
+        "second": [
+          2661,
+          10713
+        ],
+        "first_act1": [
+          20851,
+          25460
+        ],
+        "first_act2": [
+          14509,
+          17503
+        ],
+        "first_act3": [
+          3017,
+          3950
+        ],
+        "first_act4": [
+          67,
+          739
+        ],
+        "second_first_picked": [
+          1366,
+          8833
+        ],
+        "second_first_declined": [
+          1295,
+          1880
+        ]
+      },
+      "Feel No Pain": {
+        "overall": [
+          72033,
+          82067
+        ],
+        "first": [
+          50957,
+          56096
+        ],
+        "second": [
+          16620,
+          19834
+        ],
+        "first_act1": [
+          20563,
+          23718
+        ],
+        "first_act2": [
+          15830,
+          16999
+        ],
+        "first_act3": [
+          13141,
+          13880
+        ],
+        "first_act4": [
+          1423,
+          1499
+        ],
+        "second_first_picked": [
+          14678,
+          17673
+        ],
+        "second_first_declined": [
+          1942,
+          2161
+        ]
+      },
+      "Fiend Fire": {
+        "overall": [
+          22345,
+          56569
+        ],
+        "first": [
+          20230,
+          44967
+        ],
+        "second": [
+          1924,
+          10158
+        ],
+        "first_act1": [
+          14965,
+          25484
+        ],
+        "first_act2": [
+          4223,
+          15327
+        ],
+        "first_act3": [
+          895,
+          3493
+        ],
+        "first_act4": [
+          147,
+          663
+        ],
+        "second_first_picked": [
+          950,
+          5647
+        ],
+        "second_first_declined": [
+          974,
+          4511
+        ]
+      },
+      "Fire Breathing": {
+        "overall": [
+          16203,
+          65960
+        ],
+        "first": [
+          13741,
+          47952
+        ],
+        "second": [
+          2054,
+          14164
+        ],
+        "first_act1": [
+          9040,
+          21908
+        ],
+        "first_act2": [
+          2832,
+          12965
+        ],
+        "first_act3": [
+          1573,
+          11776
+        ],
+        "first_act4": [
+          296,
+          1303
+        ],
+        "second_first_picked": [
+          555,
+          4473
+        ],
+        "second_first_declined": [
+          1499,
+          9691
+        ]
+      },
+      "Flame Barrier": {
+        "overall": [
+          22507,
+          67293
+        ],
+        "first": [
+          16338,
+          48427
+        ],
+        "second": [
+          4805,
+          14896
+        ],
+        "first_act1": [
+          7863,
+          21896
+        ],
+        "first_act2": [
+          4080,
+          13207
+        ],
+        "first_act3": [
+          3929,
+          12068
+        ],
+        "first_act4": [
+          466,
+          1256
+        ],
+        "second_first_picked": [
+          2210,
+          5297
+        ],
+        "second_first_declined": [
+          2595,
+          9599
+        ]
+      },
+      "Flex": {
+        "overall": [
+          2043,
+          160068
+        ],
+        "first": [
+          874,
+          78736
+        ],
+        "second": [
+          722,
+          46973
+        ],
+        "first_act1": [
+          191,
+          44549
+        ],
+        "first_act2": [
+          462,
+          19335
+        ],
+        "first_act3": [
+          202,
+          13824
+        ],
+        "first_act4": [
+          19,
+          1028
+        ],
+        "second_first_picked": [
+          22,
+          473
+        ],
+        "second_first_declined": [
+          700,
+          46500
+        ]
+      },
+      "Ghostly Armor": {
+        "overall": [
+          11274,
+          64353
+        ],
+        "first": [
+          8952,
+          46832
+        ],
+        "second": [
+          1880,
+          13919
+        ],
+        "first_act1": [
+          5658,
+          21546
+        ],
+        "first_act2": [
+          1911,
+          12523
+        ],
+        "first_act3": [
+          1277,
+          11577
+        ],
+        "first_act4": [
+          106,
+          1186
+        ],
+        "second_first_picked": [
+          588,
+          3058
+        ],
+        "second_first_declined": [
+          1292,
+          10861
+        ]
+      },
+      "Havoc": {
+        "overall": [
+          26903,
+          172159
+        ],
+        "first": [
+          12429,
+          81276
+        ],
+        "second": [
+          8942,
+          50963
+        ],
+        "first_act1": [
+          5417,
+          47440
+        ],
+        "first_act2": [
+          5186,
+          20328
+        ],
+        "first_act3": [
+          1771,
+          12731
+        ],
+        "first_act4": [
+          55,
+          777
+        ],
+        "second_first_picked": [
+          1654,
+          7513
+        ],
+        "second_first_declined": [
+          7288,
+          43450
+        ]
+      },
+      "Headbutt": {
+        "overall": [
+          44185,
+          174293
+        ],
+        "first": [
+          35511,
+          81935
+        ],
+        "second": [
+          7281,
+          51590
+        ],
+        "first_act1": [
+          32285,
+          51824
+        ],
+        "first_act2": [
+          2976,
+          17943
+        ],
+        "first_act3": [
+          227,
+          11400
+        ],
+        "first_act4": [
+          23,
+          768
+        ],
+        "second_first_picked": [
+          3559,
+          25599
+        ],
+        "second_first_declined": [
+          3722,
+          25991
+        ]
+      },
+      "Heavy Blade": {
+        "overall": [
+          2494,
+          161087
+        ],
+        "first": [
+          956,
+          78746
+        ],
+        "second": [
+          857,
+          47278
+        ],
+        "first_act1": [
+          100,
+          44461
+        ],
+        "first_act2": [
+          570,
+          19639
+        ],
+        "first_act3": [
+          241,
+          13620
+        ],
+        "first_act4": [
+          45,
+          1026
+        ],
+        "second_first_picked": [
+          54,
+          525
+        ],
+        "second_first_declined": [
+          803,
+          46753
+        ]
+      },
+      "Hemokinesis": {
+        "overall": [
+          5753,
+          60001
+        ],
+        "first": [
+          5483,
+          44416
+        ],
+        "second": [
+          252,
+          12511
+        ],
+        "first_act1": [
+          5191,
+          20691
+        ],
+        "first_act2": [
+          263,
+          11353
+        ],
+        "first_act3": [
+          19,
+          11237
+        ],
+        "first_act4": [
+          10,
+          1135
+        ],
+        "second_first_picked": [
+          51,
+          2185
+        ],
+        "second_first_declined": [
+          201,
+          10326
+        ]
+      },
+      "Immolate": {
+        "overall": [
+          9065,
+          52852
+        ],
+        "first": [
+          8795,
+          42500
+        ],
+        "second": [
+          261,
+          9033
+        ],
+        "first_act1": [
+          8302,
+          24347
+        ],
+        "first_act2": [
+          466,
+          14329
+        ],
+        "first_act3": [
+          19,
+          3198
+        ],
+        "first_act4": [
+          8,
+          626
+        ],
+        "second_first_picked": [
+          61,
+          2771
+        ],
+        "second_first_declined": [
+          200,
+          6262
+        ]
+      },
+      "Impervious": {
+        "overall": [
+          40268,
+          62306
+        ],
+        "first": [
+          31346,
+          48451
+        ],
+        "second": [
+          7721,
+          12032
+        ],
+        "first_act1": [
+          15544,
+          25654
+        ],
+        "first_act2": [
+          11539,
+          17697
+        ],
+        "first_act3": [
+          3581,
+          4138
+        ],
+        "first_act4": [
+          682,
+          962
+        ],
+        "second_first_picked": [
+          4900,
+          7865
+        ],
+        "second_first_declined": [
+          2821,
+          4167
+        ]
+      },
+      "Infernal Blade": {
+        "overall": [
+          12335,
+          62890
+        ],
+        "first": [
+          10717,
+          46083
+        ],
+        "second": [
+          1446,
+          13354
+        ],
+        "first_act1": [
+          8681,
+          22065
+        ],
+        "first_act2": [
+          1795,
+          12094
+        ],
+        "first_act3": [
+          233,
+          10890
+        ],
+        "first_act4": [
+          8,
+          1034
+        ],
+        "second_first_picked": [
+          675,
+          4032
+        ],
+        "second_first_declined": [
+          771,
+          9322
+        ]
+      },
+      "Inflame": {
+        "overall": [
+          23280,
+          65944
+        ],
+        "first": [
+          18770,
+          47878
+        ],
+        "second": [
+          3674,
+          14372
+        ],
+        "first_act1": [
+          11280,
+          22049
+        ],
+        "first_act2": [
+          4362,
+          13227
+        ],
+        "first_act3": [
+          2751,
+          11395
+        ],
+        "first_act4": [
+          377,
+          1207
+        ],
+        "second_first_picked": [
+          1725,
+          6253
+        ],
+        "second_first_declined": [
+          1949,
+          8119
+        ]
+      },
+      "Intimidate": {
+        "overall": [
+          38547,
+          76350
+        ],
+        "first": [
+          26651,
+          53061
+        ],
+        "second": [
+          9373,
+          17922
+        ],
+        "first_act1": [
+          9631,
+          23099
+        ],
+        "first_act2": [
+          8836,
+          15584
+        ],
+        "first_act3": [
+          7721,
+          13198
+        ],
+        "first_act4": [
+          463,
+          1180
+        ],
+        "second_first_picked": [
+          4605,
+          8502
+        ],
+        "second_first_declined": [
+          4768,
+          9420
+        ]
+      },
+      "Iron Wave": {
+        "overall": [
+          17754,
+          166792
+        ],
+        "first": [
+          12241,
+          80235
+        ],
+        "second": [
+          3454,
+          49097
+        ],
+        "first_act1": [
+          10234,
+          47945
+        ],
+        "first_act2": [
+          1096,
+          18507
+        ],
+        "first_act3": [
+          755,
+          12847
+        ],
+        "first_act4": [
+          156,
+          936
+        ],
+        "second_first_picked": [
+          547,
+          8421
+        ],
+        "second_first_declined": [
+          2907,
+          40676
+        ]
+      },
+      "Juggernaut": {
+        "overall": [
+          9857,
+          53576
+        ],
+        "first": [
+          7858,
+          42992
+        ],
+        "second": [
+          1755,
+          9292
+        ],
+        "first_act1": [
+          3622,
+          22961
+        ],
+        "first_act2": [
+          2820,
+          15641
+        ],
+        "first_act3": [
+          976,
+          3535
+        ],
+        "first_act4": [
+          440,
+          855
+        ],
+        "second_first_picked": [
+          320,
+          1741
+        ],
+        "second_first_declined": [
+          1435,
+          7551
+        ]
+      },
+      "Limit Break": {
+        "overall": [
+          6728,
+          52652
+        ],
+        "first": [
+          4815,
+          42336
+        ],
+        "second": [
+          1641,
+          9089
+        ],
+        "first_act1": [
+          973,
+          22424
+        ],
+        "first_act2": [
+          2392,
+          15492
+        ],
+        "first_act3": [
+          1160,
+          3613
+        ],
+        "first_act4": [
+          290,
+          807
+        ],
+        "second_first_picked": [
+          351,
+          870
+        ],
+        "second_first_declined": [
+          1290,
+          8219
+        ]
+      },
+      "Metallicize": {
+        "overall": [
+          20624,
+          67457
+        ],
+        "first": [
+          16949,
+          48462
+        ],
+        "second": [
+          3082,
+          14907
+        ],
+        "first_act1": [
+          12692,
+          22788
+        ],
+        "first_act2": [
+          2938,
+          13028
+        ],
+        "first_act3": [
+          1088,
+          11377
+        ],
+        "first_act4": [
+          231,
+          1269
+        ],
+        "second_first_picked": [
+          1790,
+          6340
+        ],
+        "second_first_declined": [
+          1292,
+          8567
+        ]
+      },
+      "Offering": {
+        "overall": [
+          54494,
+          62171
+        ],
+        "first": [
+          43547,
+          48139
+        ],
+        "second": [
+          9606,
+          12113
+        ],
+        "first_act1": [
+          23615,
+          25475
+        ],
+        "first_act2": [
+          15132,
+          17466
+        ],
+        "first_act3": [
+          3902,
+          4183
+        ],
+        "first_act4": [
+          898,
+          1015
+        ],
+        "second_first_picked": [
+          8839,
+          11202
+        ],
+        "second_first_declined": [
+          767,
+          911
+        ]
+      },
+      "Perfected Strike": {
+        "overall": [
+          1244,
+          161462
+        ],
+        "first": [
+          981,
+          78899
+        ],
+        "second": [
+          209,
+          47339
+        ],
+        "first_act1": [
+          880,
+          45501
+        ],
+        "first_act2": [
+          98,
+          19056
+        ],
+        "first_act3": [
+          3,
+          13364
+        ],
+        "first_act4": [
+          0,
+          978
+        ],
+        "second_first_picked": [
+          14,
+          725
+        ],
+        "second_first_declined": [
+          195,
+          46614
+        ]
+      },
+      "Pommel Strike": {
+        "overall": [
+          100077,
+          198953
+        ],
+        "first": [
+          62948,
+          87230
+        ],
+        "second": [
+          26219,
+          59914
+        ],
+        "first_act1": [
+          43873,
+          53809
+        ],
+        "first_act2": [
+          13524,
+          21803
+        ],
+        "first_act3": [
+          5273,
+          10912
+        ],
+        "first_act4": [
+          278,
+          706
+        ],
+        "second_first_picked": [
+          18751,
+          44661
+        ],
+        "second_first_declined": [
+          7468,
+          15253
+        ]
+      },
+      "Power Through": {
+        "overall": [
+          38843,
+          73106
+        ],
+        "first": [
+          32225,
+          52897
+        ],
+        "second": [
+          5677,
+          16072
+        ],
+        "first_act1": [
+          16169,
+          23788
+        ],
+        "first_act2": [
+          8961,
+          15303
+        ],
+        "first_act3": [
+          6578,
+          12604
+        ],
+        "first_act4": [
+          517,
+          1202
+        ],
+        "second_first_picked": [
+          2825,
+          9659
+        ],
+        "second_first_declined": [
+          2852,
+          6413
+        ]
+      },
+      "Pummel": {
+        "overall": [
+          5796,
+          60523
+        ],
+        "first": [
+          4992,
+          44835
+        ],
+        "second": [
+          726,
+          12672
+        ],
+        "first_act1": [
+          3992,
+          20789
+        ],
+        "first_act2": [
+          884,
+          11853
+        ],
+        "first_act3": [
+          85,
+          11113
+        ],
+        "first_act4": [
+          31,
+          1080
+        ],
+        "second_first_picked": [
+          265,
+          1827
+        ],
+        "second_first_declined": [
+          461,
+          10845
+        ]
+      },
+      "Rage": {
+        "overall": [
+          16126,
+          65342
+        ],
+        "first": [
+          12244,
+          47721
+        ],
+        "second": [
+          3222,
+          14046
+        ],
+        "first_act1": [
+          4447,
+          21080
+        ],
+        "first_act2": [
+          3960,
+          13207
+        ],
+        "first_act3": [
+          3373,
+          12138
+        ],
+        "first_act4": [
+          464,
+          1296
+        ],
+        "second_first_picked": [
+          743,
+          3248
+        ],
+        "second_first_declined": [
+          2479,
+          10798
+        ]
+      },
+      "Rampage": {
+        "overall": [
+          5058,
+          58942
+        ],
+        "first": [
+          4430,
+          44064
+        ],
+        "second": [
+          528,
+          11952
+        ],
+        "first_act1": [
+          3235,
+          20009
+        ],
+        "first_act2": [
+          636,
+          11659
+        ],
+        "first_act3": [
+          478,
+          11285
+        ],
+        "first_act4": [
+          81,
+          1111
+        ],
+        "second_first_picked": [
+          26,
+          1436
+        ],
+        "second_first_declined": [
+          502,
+          10516
+        ]
+      },
+      "Reaper": {
+        "overall": [
+          42811,
+          61488
+        ],
+        "first": [
+          36751,
+          48013
+        ],
+        "second": [
+          5466,
+          11647
+        ],
+        "first_act1": [
+          19716,
+          25592
+        ],
+        "first_act2": [
+          13444,
+          17563
+        ],
+        "first_act3": [
+          3192,
+          4045
+        ],
+        "first_act4": [
+          399,
+          813
+        ],
+        "second_first_picked": [
+          3828,
+          9165
+        ],
+        "second_first_declined": [
+          1638,
+          2482
+        ]
+      },
+      "Reckless Charge": {
+        "overall": [
+          21148,
+          66502
+        ],
+        "first": [
+          17458,
+          48676
+        ],
+        "second": [
+          3161,
+          14226
+        ],
+        "first_act1": [
+          8589,
+          21652
+        ],
+        "first_act2": [
+          4824,
+          13548
+        ],
+        "first_act3": [
+          3593,
+          12182
+        ],
+        "first_act4": [
+          452,
+          1294
+        ],
+        "second_first_picked": [
+          766,
+          4981
+        ],
+        "second_first_declined": [
+          2395,
+          9245
+        ]
+      },
+      "Rupture": {
+        "overall": [
+          6045,
+          60629
+        ],
+        "first": [
+          4116,
+          44819
+        ],
+        "second": [
+          1511,
+          12637
+        ],
+        "first_act1": [
+          316,
+          19027
+        ],
+        "first_act2": [
+          1377,
+          12492
+        ],
+        "first_act3": [
+          2063,
+          11890
+        ],
+        "first_act4": [
+          360,
+          1410
+        ],
+        "second_first_picked": [
+          178,
+          716
+        ],
+        "second_first_declined": [
+          1333,
+          11921
+        ]
+      },
+      "Searing Blow": {
+        "overall": [
+          21,
+          58669
+        ],
+        "first": [
+          17,
+          43837
+        ],
+        "second": [
+          4,
+          11934
+        ],
+        "first_act1": [
+          1,
+          18892
+        ],
+        "first_act2": [
+          13,
+          12048
+        ],
+        "first_act3": [
+          1,
+          11663
+        ],
+        "first_act4": [
+          2,
+          1234
+        ],
+        "second_first_picked": [
+          0,
+          3
+        ],
+        "second_first_declined": [
+          4,
+          11931
+        ]
+      },
+      "Second Wind": {
+        "overall": [
+          63917,
+          80641
+        ],
+        "first": [
+          48048,
+          56132
+        ],
+        "second": [
+          12842,
+          19070
+        ],
+        "first_act1": [
+          19329,
+          23736
+        ],
+        "first_act2": [
+          14815,
+          16851
+        ],
+        "first_act3": [
+          12659,
+          13932
+        ],
+        "first_act4": [
+          1245,
+          1613
+        ],
+        "second_first_picked": [
+          10227,
+          15904
+        ],
+        "second_first_declined": [
+          2615,
+          3166
+        ]
+      },
+      "Seeing Red": {
+        "overall": [
+          37881,
+          75251
+        ],
+        "first": [
+          26239,
+          52646
+        ],
+        "second": [
+          9100,
+          17483
+        ],
+        "first_act1": [
+          8985,
+          22860
+        ],
+        "first_act2": [
+          9303,
+          15619
+        ],
+        "first_act3": [
+          7404,
+          12991
+        ],
+        "first_act4": [
+          547,
+          1176
+        ],
+        "second_first_picked": [
+          4496,
+          8235
+        ],
+        "second_first_declined": [
+          4604,
+          9248
+        ]
+      },
+      "Sentinel": {
+        "overall": [
+          14000,
+          64459
+        ],
+        "first": [
+          9330,
+          46962
+        ],
+        "second": [
+          3684,
+          13979
+        ],
+        "first_act1": [
+          829,
+          19100
+        ],
+        "first_act2": [
+          4146,
+          13646
+        ],
+        "first_act3": [
+          4025,
+          13020
+        ],
+        "first_act4": [
+          330,
+          1196
+        ],
+        "second_first_picked": [
+          917,
+          2275
+        ],
+        "second_first_declined": [
+          2767,
+          11704
+        ]
+      },
+      "Sever Soul": {
+        "overall": [
+          15505,
+          65106
+        ],
+        "first": [
+          13399,
+          47628
+        ],
+        "second": [
+          1871,
+          13932
+        ],
+        "first_act1": [
+          7736,
+          21251
+        ],
+        "first_act2": [
+          3363,
+          13159
+        ],
+        "first_act3": [
+          2120,
+          12044
+        ],
+        "first_act4": [
+          180,
+          1174
+        ],
+        "second_first_picked": [
+          229,
+          4124
+        ],
+        "second_first_declined": [
+          1642,
+          9808
+        ]
+      },
+      "Shockwave": {
+        "overall": [
+          66366,
+          80144
+        ],
+        "first": [
+          50796,
+          55733
+        ],
+        "second": [
+          13228,
+          19203
+        ],
+        "first_act1": [
+          22449,
+          23742
+        ],
+        "first_act2": [
+          14854,
+          16675
+        ],
+        "first_act3": [
+          12205,
+          13794
+        ],
+        "first_act4": [
+          1288,
+          1522
+        ],
+        "second_first_picked": [
+          12007,
+          17711
+        ],
+        "second_first_declined": [
+          1221,
+          1492
+        ]
+      },
+      "Shrug It Off": {
+        "overall": [
+          126846,
+          213052
+        ],
+        "first": [
+          59088,
+          88046
+        ],
+        "second": [
+          36589,
+          62795
+        ],
+        "first_act1": [
+          36688,
+          53253
+        ],
+        "first_act2": [
+          14781,
+          22338
+        ],
+        "first_act3": [
+          7300,
+          11754
+        ],
+        "first_act4": [
+          319,
+          701
+        ],
+        "second_first_picked": [
+          24427,
+          42525
+        ],
+        "second_first_declined": [
+          12162,
+          20270
+        ]
+      },
+      "Spot Weakness": {
+        "overall": [
+          36310,
+          69595
+        ],
+        "first": [
+          28454,
+          50327
+        ],
+        "second": [
+          6388,
+          15365
+        ],
+        "first_act1": [
+          12997,
+          22618
+        ],
+        "first_act2": [
+          8495,
+          14562
+        ],
+        "first_act3": [
+          6396,
+          11895
+        ],
+        "first_act4": [
+          566,
+          1252
+        ],
+        "second_first_picked": [
+          3417,
+          8722
+        ],
+        "second_first_declined": [
+          2971,
+          6643
+        ]
+      },
+      "Strike_R": {
+        "overall": [
+          0,
+          0
+        ],
+        "first": [
+          0,
+          0
+        ],
+        "second": [
+          0,
+          0
+        ],
+        "first_act1": [
+          0,
+          0
+        ],
+        "first_act2": [
+          0,
+          0
+        ],
+        "first_act3": [
+          0,
+          0
+        ],
+        "first_act4": [
+          0,
+          0
+        ],
+        "second_first_picked": [
+          0,
+          0
+        ],
+        "second_first_declined": [
+          0,
+          0
+        ]
+      },
+      "Sword Boomerang": {
+        "overall": [
+          1276,
+          159210
+        ],
+        "first": [
+          641,
+          78511
+        ],
+        "second": [
+          360,
+          46772
+        ],
+        "first_act1": [
+          458,
+          44751
+        ],
+        "first_act2": [
+          65,
+          19143
+        ],
+        "first_act3": [
+          79,
+          13598
+        ],
+        "first_act4": [
+          39,
+          1019
+        ],
+        "second_first_picked": [
+          6,
+          384
+        ],
+        "second_first_declined": [
+          354,
+          46388
+        ]
+      },
+      "Thunderclap": {
+        "overall": [
+          3319,
+          159319
+        ],
+        "first": [
+          2156,
+          78562
+        ],
+        "second": [
+          826,
+          46773
+        ],
+        "first_act1": [
+          1488,
+          45238
+        ],
+        "first_act2": [
+          583,
+          19209
+        ],
+        "first_act3": [
+          74,
+          13220
+        ],
+        "first_act4": [
+          11,
+          895
+        ],
+        "second_first_picked": [
+          40,
+          1428
+        ],
+        "second_first_declined": [
+          786,
+          45345
+        ]
+      },
+      "True Grit": {
+        "overall": [
+          37095,
+          178021
+        ],
+        "first": [
+          14106,
+          82485
+        ],
+        "second": [
+          12679,
+          52935
+        ],
+        "first_act1": [
+          3585,
+          47056
+        ],
+        "first_act2": [
+          5793,
+          20854
+        ],
+        "first_act3": [
+          4534,
+          13707
+        ],
+        "first_act4": [
+          194,
+          868
+        ],
+        "second_first_picked": [
+          1859,
+          7352
+        ],
+        "second_first_declined": [
+          10820,
+          45583
+        ]
+      },
+      "Twin Strike": {
+        "overall": [
+          11135,
+          164277
+        ],
+        "first": [
+          9345,
+          79728
+        ],
+        "second": [
+          1483,
+          48456
+        ],
+        "first_act1": [
+          8972,
+          47386
+        ],
+        "first_act2": [
+          342,
+          18511
+        ],
+        "first_act3": [
+          22,
+          12894
+        ],
+        "first_act4": [
+          9,
+          937
+        ],
+        "second_first_picked": [
+          355,
+          6873
+        ],
+        "second_first_declined": [
+          1128,
+          41583
+        ]
+      },
+      "Uppercut": {
+        "overall": [
+          26015,
+          66536
+        ],
+        "first": [
+          22545,
+          48702
+        ],
+        "second": [
+          2910,
+          14295
+        ],
+        "first_act1": [
+          14167,
+          22836
+        ],
+        "first_act2": [
+          4214,
+          12944
+        ],
+        "first_act3": [
+          3542,
+          11619
+        ],
+        "first_act4": [
+          622,
+          1303
+        ],
+        "second_first_picked": [
+          935,
+          7150
+        ],
+        "second_first_declined": [
+          1975,
+          7145
+        ]
+      },
+      "Warcry": {
+        "overall": [
+          51746,
+          185794
+        ],
+        "first": [
+          18456,
+          83706
+        ],
+        "second": [
+          17555,
+          54997
+        ],
+        "first_act1": [
+          4788,
+          47162
+        ],
+        "first_act2": [
+          8081,
+          22107
+        ],
+        "first_act3": [
+          5394,
+          13645
+        ],
+        "first_act4": [
+          193,
+          792
+        ],
+        "second_first_picked": [
+          4312,
+          10299
+        ],
+        "second_first_declined": [
+          13243,
+          44698
+        ]
+      },
+      "Whirlwind": {
+        "overall": [
+          5006,
+          59699
+        ],
+        "first": [
+          4655,
+          44334
+        ],
+        "second": [
+          319,
+          12250
+        ],
+        "first_act1": [
+          3850,
+          20352
+        ],
+        "first_act2": [
+          748,
+          11895
+        ],
+        "first_act3": [
+          50,
+          11037
+        ],
+        "first_act4": [
+          7,
+          1050
+        ],
+        "second_first_picked": [
+          20,
+          1734
+        ],
+        "second_first_declined": [
+          299,
+          10516
+        ]
+      },
+      "Wild Strike": {
+        "overall": [
+          5034,
+          161448
+        ],
+        "first": [
+          4033,
+          79167
+        ],
+        "second": [
+          751,
+          47329
+        ],
+        "first_act1": [
+          3534,
+          45749
+        ],
+        "first_act2": [
+          382,
+          19068
+        ],
+        "first_act3": [
+          90,
+          13388
+        ],
+        "first_act4": [
+          27,
+          962
+        ],
+        "second_first_picked": [
+          23,
+          2779
+        ],
+        "second_first_declined": [
+          728,
+          44550
+        ]
+      }
+    }
+  }
+}

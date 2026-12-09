@@ -1,0 +1,33 @@
+{
+  "master": 202612070931,
+  "seed_sha256": "a1f33cfe39864e6ffca92fbc78ba98b57c0a87fda2f3d87bed5c62ba10a44882",
+  "upstream": "ec5b68a036a78e267303b93710dbe48a210710bd",
+  "env": {
+    "sts": {
+      "episode": "run",
+      "content": "masked:implemented",
+      "neow_ascension": [
+        20
+      ],
+      "neow_fraction": 1.0,
+      "final_act": true,
+      "free_kill": true,
+      "gold_escrow": true,
+      "auto_claim_potions": true,
+      "deck_select_no_potions": true,
+      "afterstate_nodes": true
+    },
+    "stall_turns": 20,
+    "turn_stall_plays": 15,
+    "caps_lose": true,
+    "stall_best": true,
+    "revive_turn_cap": 50,
+    "decision_cap": 3000,
+    "turn_cap": 30
+  },
+  "policy": "pi3c10 greedy",
+  "gpu": "NVIDIA GeForce RTX 3080",
+  "torch": "2.10.0+cu128",
+  "schema": "4f61020840b917f3",
+  "engine": "1.2.0"
+}
