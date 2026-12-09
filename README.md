@@ -1,8 +1,10 @@
 # Apotheosis · 100,000 Ironclad A20 runs
 
+[Simplified Chinese README](README.zh-CN.md)
+
 Raw Slay the Spire simulation data for 100,000 distinct random seeds. The official Apotheosis v1.2.0 `pi3c10` policy played Ironclad on Ascension 20 with greedy actions and no search. **93,668 runs had a verified Heart kill (93.668%).** Credit to Kevin Li and the Apotheosis project. [Upstream release](https://github.com/StS-Apotheosis/Apotheosis/releases/tag/v1.2.0)
 
-**中文入口**　完整逐局、逐步数据放在 [v1.0 数据下载](https://github.com/Chyn1231/apotheosis-ironclad-a20-100k/releases/tag/v1.0)。只看某一局的完整动作序列，下载 `runs.zip` 即可。研究战斗出牌可另下 `combat_steps.zip`；研究选牌、商店或路线则下载 `decisions.zip` 和 `decision_options.zip`。已有的[十万局评测](reports/100000/summary.md)和[铁甲卡牌抓率](reports/100000/red-card-rates.md)也可直接阅读。
+Browse the [100,000-run evaluation summary](reports/100000/summary.md) and [Ironclad card pick rates](reports/100000/red-card-rates.md).
 
 ## Download
 
