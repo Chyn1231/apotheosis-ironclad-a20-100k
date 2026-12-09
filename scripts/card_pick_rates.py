@@ -131,7 +131,7 @@ def main():
             diag["visible_groups"] += len(visible)
             diag["opened_groups"] += len(opened)
             diag["selected_all_colors"] += sum(p is not None for _, _, p in opened)
-    reference = json.loads((args.root/"reports/100000/details.json").read_text())
+    reference = json.loads((args.root/"reports/100000/details.json").read_text(encoding="utf-8"))
     assert len(seen_seeds) == reference["completed_runs"] == 100000
     for c in catalog:
         ref = reference["offers"]["card_rewards"].get(c, {})
